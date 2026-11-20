@@ -26,10 +26,17 @@ formal citation.
 that needs to cite Mexican tax law in the right version.
 
 **What it does not do.** It reads no data from any firm or taxpayer, computes no taxes and is not tax or legal advice:
-it reports what the law says and what the courts have held. Firm portfolio data, computed figures and defense cases
-are in the [firm's connector](https://github.com/Cumplida/conector-del-despacho), with each person's account.
+it reports what the law says and what the courts have held.
 
-> This repository documents the service; the server code is not published.
+> **What this edition lacks and a Cumplida account has.** This edition answers *what the law says*. The
+> [firm connector](https://github.com/Cumplida/conector-del-despacho), with each person's account, answers *what is
+> happening with the firm's clients*: the portfolio reconciled against the SAT, where each figure comes from with its
+> invoices, tax findings with their evidence, the SAT's eleven audit-selection criteria applied to each taxpayer,
+> substance (materialidad), suppliers on SAT lists, the defense of an authority act with deadlines counted, an audit
+> drill and tax strategy. To start: «Audite a un cliente» at [cumplida.com](https://cumplida.com), a 30-day trial with
+> no card. (The site's methodology and sample report are in Spanish.)
+
+This repository documents the service; the server code is not published.
 
 **Language.** Legal content is in Spanish. Tool metadata, instructions and errors are also served in English. Queries
 must be written in Spanish with Mexican legal terms; a query in another language is not searched and the response
@@ -78,9 +85,11 @@ Full parameter tables and real, trimmed responses are in the [Spanish README](RE
 
 Also two prompts (`consulta_fiscal`, `verificar_un_texto`) and one resource (`cumplida://biblioteca/como-empezar`).
 
-Real example (`verificar_citas`, 2026-11-19): a draft quoting article 46-A of the Federal Tax Code with one word changed
-returns `"color": "rojo"`, `"motivo": "TRANSCRIPCION_ALTERADA"` and the reason: it writes «contados» where the official
-text says «contado».
+Real example (`verificar_citas`): a draft that quotes article 46-A of the Federal Tax Code word for word returns
+`"color": "verde"`, `"motivo": "CORRECTA"`; the same quote with one word changed returns `"color": "rojo"`,
+`"motivo": "TRANSCRIPCION_ALTERADA"` and the reason: it writes «contados» where the official text says «contado».
+What a draft infers from a citation without quoting it comes back amber («check it yourself»): this edition does not
+judge paraphrases.
 
 ## Every result carries
 
@@ -101,7 +110,8 @@ and `consultado_el`. Results are neutral: no promotional text and no instruction
 | Access | No sign-up | OAuth, with each person's account, role and portfolio |
 | Law in force on a date, DOF, case law, citation checks | Yes | Yes |
 | Portfolio data reconciled against the SAT, computed figures, defense cases | No | Yes |
-| Cost | Free, with usage limits | See [cumplida.com/precios](https://cumplida.com/precios) |
+| SAT audit criteria per taxpayer, substance, audit drill, strategy | No | Yes |
+| Cost | Free, with usage limits | MXN 490 per connected person per month, plus VAT; the Completo plan includes one ([pricing](https://cumplida.com/precios)) |
 
 ## How to cite
 
@@ -119,8 +129,9 @@ See also [`CITATION.cff`](CITATION.cff).
 - Security: [SECURITY.md](SECURITY.md) · https://cumplida.com/security
 - Documentation: https://cumplida.com/en/agents
 
-In the English versions of these documents, the Spanish version prevails. Queries are logged without personal data to
-improve the library; IP address and user agent are not stored, and the log is deleted after 90 days.
+In the English versions of these documents, the Spanish version prevails. Queries are logged to improve the library:
+data that identifies a person (RFC, CURP, names, emails, phone numbers, invoice folios) is replaced before storage; IP
+address and user agent are not stored, and the log is deleted after 90 days.
 
 ## License
 

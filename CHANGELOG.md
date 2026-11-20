@@ -5,13 +5,18 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/); v
 (herramientas, parámetros, campos de los resultados, límites y documentos públicos). El contenido de la biblioteca
 —leyes, reformas y precedentes— se actualiza de forma continua y no genera una versión.
 
-## [1.6.1] — 2026-11
+## [1.6.1] — 2026-11-17
 
 ### Cambiado
 
 - La guía del servidor (recurso «cómo empezar») se acortó por debajo de 6,000 caracteres.
 
-## [1.6.0] — 2026-11-16
+### Corregido (2026-11-20, sin cambio de versión)
+
+- `verificar_citas`: una transcripción literal anunciada con «Conforme al artículo…», «En términos del artículo…» o
+  «De acuerdo al artículo…» salía en ámbar; ahora sale en verde. Una palabra cambiada sigue en rojo.
+
+## 1.6.0 — 2026-11-16
 
 ### Cambiado
 
@@ -32,4 +37,3 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/); v
 - CORS: `OPTIONS /mcp` responde 204 con `Access-Control-Allow-Origin: *` y expone `Mcp-Session-Id`.
 
 [1.6.1]: https://github.com/Cumplida/biblioteca-fiscal-mcp/releases/tag/v1.6.1
-[1.6.0]: https://github.com/Cumplida/biblioteca-fiscal-mcp/releases/tag/v1.6.0

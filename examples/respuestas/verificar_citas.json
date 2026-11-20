@@ -1,57 +1,121 @@
 {
-  "_nota": "Respuesta real del conector público (https://mcp.cumplida.com/mcp, versión 1.6.1), consultada el 2026-11-19. Textos largos y listas recortados con […]. Método: tools/call.",
-  "herramienta": "verificar_citas",
-  "argumentos": {
-    "texto": "Conforme al artículo 46-A del Código Fiscal de la Federación, \"Las autoridades fiscales deberán concluir la visita que se desarrolle en el domicilio fiscal de los contribuyentes o la revisión de la contabilidad de los mismos que se efectúe en las oficinas de las propias autoridades, dentro de un plazo máximo de doce meses contados a partir de que se notifique a los contribuyentes el inicio de las facultades de comprobación\".",
-    "fecha_del_hecho": "2026-06-30"
-  },
-  "respuesta": {
-    "citas": [
-      {
-        "cita": "46-A del Código Fiscal de la Federación",
-        "en_el_texto": {
-          "inicio": 21,
-          "fin": 60
+  "_nota": "Respuestas reales del conector público (https://mcp.cumplida.com/mcp, versión 1.6.1). La primera, consultada el 2026-11-20; la segunda, el 2026-11-19. Textos largos y listas recortados con […]. Método: tools/call.",
+  "ejemplos": [
+    {
+      "caso": "Transcripción literal del CFF 46-A: verde",
+      "herramienta": "verificar_citas",
+      "argumentos": {
+        "texto": "Conforme al artículo 46-A del Código Fiscal de la Federación, \"Las autoridades fiscales deberán concluir la visita que se desarrolle en el domicilio fiscal de los contribuyentes o la revisión de la contabilidad de los mismos que se efectúe en las oficinas de las propias autoridades, dentro de un plazo máximo de doce meses contado a partir de que se notifique a los contribuyentes el inicio de las facultades de comprobación\".",
+        "fecha_del_hecho": "2026-06-30"
+      },
+      "respuesta": {
+        "citas": [
+          {
+            "cita": "46-A del Código Fiscal de la Federación",
+            "en_el_texto": {
+              "inicio": 21,
+              "fin": 60
+            },
+            "color": "verde",
+            "motivo": "CORRECTA",
+            "porque": "Existe, la transcripción es literal y la oración no le atribuye nada más.",
+            "version_cotejada": "cmufn207r01mxtzne6ykzz4no",
+            "fuente": {
+              "clase": "LEY",
+              "clave": "CFF:46-A",
+              "url": "https://cumplida.com/biblioteca/ley/cff/46-A?fecha=2026-06-30"
+            },
+            "cita_corregida": "Disposición: Artículo 46-A del Código Fiscal de la Federación\nTexto vigente desde: 1 de enero de 2022\nTexto tomado de: CÓDIGO FISCAL DE LA FEDERACIÓN — texto vigente, última reforma DOF 2026-04-09, de la Cámara de Diputados, 9 de abril de 2026",
+            "pasaje_oficial": "Las autoridades fiscales deberán concluir la visita que se desarrolle en el domicilio fiscal de los contribuyentes o la revisión de la contabilidad de los mismos que se efectúe en las oficinas de las propias autoridades, […]"
+          }
+        ],
+        "cuenta": {
+          "verde": 1,
+          "ambar": 0,
+          "rojo": 0
         },
-        "color": "rojo",
-        "motivo": "TRANSCRIPCION_ALTERADA",
-        "porque": "Lo que pone entre comillas no coincide literalmente con el texto oficial: escribe «contados» donde dice «contado».",
-        "version_cotejada": "cmufn207r01mxtzne6ykzz4no",
-        "fuente": {
-          "clase": "LEY",
-          "clave": "CFF:46-A",
-          "url": "https://cumplida.com/biblioteca/ley/cff/46-A?fecha=2026-06-30"
-        },
-        "cita_corregida": "Disposición: Artículo 46-A del Código Fiscal de la Federación\nTexto vigente desde: 1 de enero de 2022\nTexto tomado de: CÓDIGO FISCAL DE LA FEDERACIÓN — texto vigente, última reforma DOF 2026-04-09, de la Cámara de Diputados, 9 de abril de 2026",
-        "pasaje_oficial": "Las autoridades fiscales deberán concluir la visita que se desarrolle en el domicilio fiscal de los contribuyentes o la revisión de la contabilidad de los mismos que se efectúe en las oficinas de las propias autoridades, dentro de un plazo máximo de doce meses contado a partir de que se notifique a los contribuyentes e […]"
+        "fecha_de_referencia": "2026-06-30",
+        "nota": null,
+        "precedentes_que_no_cita": [
+          {
+            "clave": "TFJA:47821",
+            "numero": "IX-J-1aS-32",
+            "rubro": "REVISIÓN DE ESCRITORIO O GABINETE. EL PLAZO PARA LA CADUCIDAD DE LOS DOCE MESES QUE PREVÉ EL ARTÍCULO 46-A DEL CÓDIGO FISCAL DE LA FEDERACIÓN, NO INCLUYE EL TÉRMINO DE VEINTE DÍAS QUE CONTEMPLA EL ARTÍCULO 48, FRACCIÓN VI DEL MISMO ORDENAMIENTO.",
+            "articulo": "CFF:46-A",
+            "url": null
+          },
+          {
+            "clave": "TFJA:47492",
+            "numero": "IX-J-1aS-27",
+            "rubro": "VISITA DOMICILIARIA. LA SUSPENSIÓN DEL PLAZO PARA SU CONCLUSIÓN, PREVISTA EN EL PENÚLTIMO PÁRRAFO DEL ARTÍCULO 46-A DEL CÓDIGO FISCAL DE LA FEDERACIÓN, NO SE ACTUALIZA CUANDO EL MEDIO DE DEFENSA ES INTERPUESTO POR EL CONTRIBUYENTE EN CONTRA DE LAS MULTAS O DEL ASEGURAMIENTO A SUS CUENTAS BANCARIAS.",
+            "articulo": "CFF:46-A",
+            "url": null
+          },
+          "[… 1 más en la respuesta completa]"
+        ],
+        "atribucion": "Fuente: Biblioteca fiscal de Cumplida, edición abierta · cumplida.com",
+        "aviso_legal": "Información de consulta; no constituye asesoría fiscal ni legal.",
+        "consultado_el": "2026-11-20T09:14:27-06:00",
+        "modo": "texto",
+        "version_de_la_lista_blanca": 1
       }
-    ],
-    "cuenta": {
-      "verde": 0,
-      "ambar": 0,
-      "rojo": 1
     },
-    "fecha_de_referencia": "2026-06-30",
-    "nota": null,
-    "precedentes_que_no_cita": [
-      {
-        "clave": "TFJA:47821",
-        "numero": "IX-J-1aS-32",
-        "rubro": "REVISIÓN DE ESCRITORIO O GABINETE. EL PLAZO PARA LA CADUCIDAD DE LOS DOCE MESES QUE PREVÉ EL ARTÍCULO 46-A DEL CÓDIGO FISCAL DE LA FEDERACIÓN, NO INCLUYE EL TÉRMINO DE VEINTE DÍAS QUE CONTEMPLA EL ARTÍCULO 48, FRACCIÓN VI DEL MISMO ORDENAMIENTO.",
-        "articulo": "CFF:46-A",
-        "url": null
+    {
+      "caso": "La misma transcripción con una palabra cambiada («contados» por «contado»): rojo",
+      "herramienta": "verificar_citas",
+      "argumentos": {
+        "texto": "Conforme al artículo 46-A del Código Fiscal de la Federación, \"Las autoridades fiscales deberán concluir la visita que se desarrolle en el domicilio fiscal de los contribuyentes o la revisión de la contabilidad de los mismos que se efectúe en las oficinas de las propias autoridades, dentro de un plazo máximo de doce meses contados a partir de que se notifique a los contribuyentes el inicio de las facultades de comprobación\".",
+        "fecha_del_hecho": "2026-06-30"
       },
-      {
-        "clave": "TFJA:47492",
-        "numero": "IX-J-1aS-27",
-        "rubro": "VISITA DOMICILIARIA. LA SUSPENSIÓN DEL PLAZO PARA SU CONCLUSIÓN, PREVISTA EN EL PENÚLTIMO PÁRRAFO DEL ARTÍCULO 46-A DEL CÓDIGO FISCAL DE LA FEDERACIÓN, NO SE ACTUALIZA CUANDO EL MEDIO DE DEFENSA ES INTERPUESTO POR EL CONTRIBUYENTE EN CONTRA DE LAS MULTAS O DEL ASEGURAMIENTO A SUS CUENTAS BANCARIAS.",
-        "articulo": "CFF:46-A",
-        "url": null
-      },
-      "[… 1 más en la respuesta completa]"
-    ],
-    "atribucion": "Fuente: Biblioteca fiscal de Cumplida, edición abierta · cumplida.com",
-    "aviso_legal": "Información de consulta; no constituye asesoría fiscal ni legal.",
-    "consultado_el": "2026-11-19T18:22:00-06:00"
-  }
+      "respuesta": {
+        "citas": [
+          {
+            "cita": "46-A del Código Fiscal de la Federación",
+            "en_el_texto": {
+              "inicio": 21,
+              "fin": 60
+            },
+            "color": "rojo",
+            "motivo": "TRANSCRIPCION_ALTERADA",
+            "porque": "Lo que pone entre comillas no coincide literalmente con el texto oficial: escribe «contados» donde dice «contado».",
+            "version_cotejada": "cmufn207r01mxtzne6ykzz4no",
+            "fuente": {
+              "clase": "LEY",
+              "clave": "CFF:46-A",
+              "url": "https://cumplida.com/biblioteca/ley/cff/46-A?fecha=2026-06-30"
+            },
+            "cita_corregida": "Disposición: Artículo 46-A del Código Fiscal de la Federación\nTexto vigente desde: 1 de enero de 2022\nTexto tomado de: CÓDIGO FISCAL DE LA FEDERACIÓN — texto vigente, última reforma DOF 2026-04-09, de la Cámara de Diputados, 9 de abril de 2026",
+            "pasaje_oficial": "Las autoridades fiscales deberán concluir la visita que se desarrolle en el domicilio fiscal de los contribuyentes o la revisión de la contabilidad de los mismos que se efectúe en las oficinas de las propias autoridades, dentro de un plazo máximo de doce meses contado a partir de que se notifique a los contribuyentes e […]"
+          }
+        ],
+        "cuenta": {
+          "verde": 0,
+          "ambar": 0,
+          "rojo": 1
+        },
+        "fecha_de_referencia": "2026-06-30",
+        "nota": null,
+        "precedentes_que_no_cita": [
+          {
+            "clave": "TFJA:47821",
+            "numero": "IX-J-1aS-32",
+            "rubro": "REVISIÓN DE ESCRITORIO O GABINETE. EL PLAZO PARA LA CADUCIDAD DE LOS DOCE MESES QUE PREVÉ EL ARTÍCULO 46-A DEL CÓDIGO FISCAL DE LA FEDERACIÓN, NO INCLUYE EL TÉRMINO DE VEINTE DÍAS QUE CONTEMPLA EL ARTÍCULO 48, FRACCIÓN VI DEL MISMO ORDENAMIENTO.",
+            "articulo": "CFF:46-A",
+            "url": null
+          },
+          {
+            "clave": "TFJA:47492",
+            "numero": "IX-J-1aS-27",
+            "rubro": "VISITA DOMICILIARIA. LA SUSPENSIÓN DEL PLAZO PARA SU CONCLUSIÓN, PREVISTA EN EL PENÚLTIMO PÁRRAFO DEL ARTÍCULO 46-A DEL CÓDIGO FISCAL DE LA FEDERACIÓN, NO SE ACTUALIZA CUANDO EL MEDIO DE DEFENSA ES INTERPUESTO POR EL CONTRIBUYENTE EN CONTRA DE LAS MULTAS O DEL ASEGURAMIENTO A SUS CUENTAS BANCARIAS.",
+            "articulo": "CFF:46-A",
+            "url": null
+          },
+          "[… 1 más en la respuesta completa]"
+        ],
+        "atribucion": "Fuente: Biblioteca fiscal de Cumplida, edición abierta · cumplida.com",
+        "aviso_legal": "Información de consulta; no constituye asesoría fiscal ni legal.",
+        "consultado_el": "2026-11-19T18:22:00-06:00"
+      }
+    }
+  ]
 }

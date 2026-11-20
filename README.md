@@ -31,11 +31,18 @@ formal.
 que necesite citar la ley fiscal mexicana con la versión correcta.
 
 **Qué no hace.** No lee datos de ningún despacho ni de ningún contribuyente, no calcula impuestos y no es asesoría
-fiscal ni legal: informa qué dice la norma y qué han resuelto los tribunales. Los datos de la cartera, las cifras
-calculadas y los casos de defensa están en el [conector del despacho](https://github.com/Cumplida/conector-del-despacho),
-con la cuenta de cada persona.
+fiscal ni legal: informa qué dice la norma y qué han resuelto los tribunales.
 
-> Este repositorio documenta el servicio; el código del servidor no se publica.
+> **Lo que esta edición no tiene y sí tiene una cuenta de Cumplida.** Esta edición responde *qué dice la ley*. El
+> [conector del despacho](https://github.com/Cumplida/conector-del-despacho), con la cuenta de cada persona, responde
+> *qué pasa con los clientes del despacho*: la cartera conciliada contra el SAT, de dónde sale cada cifra con sus
+> comprobantes, las observaciones con su evidencia, los [once criterios de auditoría del SAT](https://cumplida.com/criterios-de-auditoria-del-sat)
+> frente a cada contribuyente, la materialidad, los proveedores en listas, la defensa de un acto con los plazos contados,
+> el simulacro de auditoría y la estrategia. Para empezar: «Audite a un cliente» en [cumplida.com](https://cumplida.com),
+> prueba de 30 días, sin tarjeta y con Cumplida completa. Cómo audita: [metodología](https://cumplida.com/metodologia) ·
+> [informe de ejemplo](https://cumplida.com/informe-de-ejemplo).
+
+Este repositorio documenta el servicio; el código del servidor no se publica.
 
 ## Contenido
 
@@ -130,8 +137,8 @@ Nueve herramientas, todas de sólo lectura (`readOnlyHint: true`, `destructiveHi
 `openWorldHint: false`). Las fechas van en `AAAA-MM-DD`; los periodos, en `AAAA-MM` o `AAAA`. La búsqueda es por texto
 y en español, con los términos legales mexicanos.
 
-Los ejemplos son respuestas reales del conector (versión 1.6.1, consultadas el 2026-11-19), recortadas; la respuesta
-completa de cada uno está en [`examples/respuestas/`](examples/respuestas/).
+Los ejemplos son respuestas reales del conector (versión 1.6.1, consultadas el 2026-11-19 y cotejadas otra vez el
+2026-11-20), recortadas; la respuesta completa de cada uno está en [`examples/respuestas/`](examples/respuestas/).
 
 ### `normativa_vigente` — Ley vigente al día del hecho
 
@@ -163,7 +170,7 @@ decreto del DOF que le dio ese texto y la compilación de donde se tomó.
 
 | Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| `referencia` | texto, 2–120 | «CFF 69-B», «art. 27 LISR», «regla 2.7.1.21». |
+| `referencia` | texto, 2–120 | «CFF 69-B», «art. 27 LISR», «regla 2.7.1.21». La `clave` de un resultado (`CFF:69-B`) no es una referencia: escriba «CFF 69-B» o use el `version_id`. |
 | `version_id` | texto | El `version_id` que dio otra herramienta: lee esa versión exacta. |
 | `fecha` / `periodo` | fecha / periodo | Eligen la versión; sin ellas, la de hoy. |
 | `desde` | entero | Desde qué carácter seguir, cuando la respuesta dijo `sigue_desde`. |
@@ -340,21 +347,29 @@ cita formal corregida. Hasta 40 citas por llamada. El texto no se guarda complet
 | `texto` (obligatorio) | texto, hasta 20,000 | Lo que se transcribe de la ley o de una tesis, entre comillas, para cotejarlo literal. |
 | `fecha_del_hecho` | fecha | Decide qué versión de la ley regía. |
 
-> Un borrador que transcribe el artículo 46-A del CFF con una palabra cambiada («contados» por «contado»):
+> «Conforme al artículo 46-A del Código Fiscal de la Federación, "Las autoridades fiscales deberán concluir la visita
+> […] dentro de un plazo máximo de doce meses contado a partir de que se notifique a los contribuyentes el inicio de las
+> facultades de comprobación".» → `{"texto":"…","fecha_del_hecho":"2026-06-30"}`
 
 ```json
 {
   "citas": [
     {
       "cita": "46-A del Código Fiscal de la Federación",
-      "color": "rojo",
-      "motivo": "TRANSCRIPCION_ALTERADA",
-      "porque": "Lo que pone entre comillas no coincide literalmente con el texto oficial: escribe «contados» donde dice «contado»."
+      "color": "verde",
+      "motivo": "CORRECTA",
+      "porque": "Existe, la transcripción es literal y la oración no le atribuye nada más.",
+      "fuente": { "clase": "LEY", "clave": "CFF:46-A", "url": "https://cumplida.com/biblioteca/ley/cff/46-A?fecha=2026-06-30" }
     }
   ],
-  "cuenta": { "verde": 0, "ambar": 0, "rojo": 1 }
+  "cuenta": { "verde": 1, "ambar": 0, "rojo": 0 },
+  "precedentes_que_no_cita": [ { "numero": "IX-J-1aS-32", "articulo": "CFF:46-A" }, "[…]" ]
 }
 ```
+
+La misma transcripción con una palabra cambiada («contados» por «contado») sale en **rojo**, `TRANSCRIPCION_ALTERADA`:
+«escribe «contados» donde dice «contado»». Lo que el texto deduce de la cita sin transcribirlo sale en **ámbar**
+(«revíselo usted»): esta edición no juzga paráfrasis.
 
 ## Prompts y recurso
 
@@ -401,7 +416,9 @@ idioma no se busca: la respuesta dice cómo repetirla en español.
 | Acceso | Sin registro | OAuth, con la cuenta, el rol y la cartera de cada persona |
 | Ley vigente a la fecha del hecho, DOF, precedentes y verificación de citas | Sí | Sí |
 | Datos de la cartera conciliados contra el SAT, cifras calculadas y casos de defensa | No | Sí |
-| Costo | Gratuita, con límite de uso | Ver [cumplida.com/precios](https://cumplida.com/precios) |
+| Criterios de auditoría del SAT frente a cada contribuyente, materialidad, simulacro y estrategia | No | Sí |
+| Costo | Gratuita, con límite de uso | $490 al mes por persona conectada, más IVA; el plan Completo incluye una ([precios](https://cumplida.com/precios)) |
+| Cómo empezar | Agregar la dirección | «Audite a un cliente» en [cumplida.com](https://cumplida.com): prueba de 30 días, sin tarjeta |
 
 Lo que agrega el conector del despacho, con detalle: [Cumplida/conector-del-despacho](https://github.com/Cumplida/conector-del-despacho).
 
@@ -426,8 +443,9 @@ Formato para gestores de referencias: [`CITATION.cff`](CITATION.cff).
 | Documentación en el sitio | https://cumplida.com/agentes · https://cumplida.com/conectores |
 | Registro oficial de MCP | `com.cumplida/biblioteca` |
 
-Las consultas se registran sin datos personales para mejorar la biblioteca; no se guardan la dirección IP ni el
-agente de usuario, y el registro se borra a los 90 días.
+Las consultas se registran para mejorar la biblioteca: antes de guardarse se sustituyen los datos que identifican a una
+persona (RFC, CURP, nombres, correos, teléfonos, folios fiscales); no se guardan la dirección IP ni el agente de
+usuario, y el registro se borra a los 90 días. No escriba datos de sus clientes en una consulta.
 
 Para reportar un texto legal con un error, abra un *issue* con la plantilla «Error en un texto legal» o escriba a
 soporte@cumplida.com.

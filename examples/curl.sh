@@ -38,5 +38,5 @@ llamar precedentes_de_un_articulo '{"articulo":"CFF 69-B","tema":"plazo para des
 # ¿Sigue vigente este criterio?
 llamar vigencia_de_un_criterio '{"referencia":"2a./J. 93/2019 (10a.)"}'
 
-# Verificar las citas de un texto (la transcripción, entre comillas)
-llamar verificar_citas '{"texto":"Conforme al artículo 46-A del Código Fiscal de la Federación, las autoridades \"deberán concluir la visita\" dentro del plazo legal.","fecha_del_hecho":"2026-06-30"}'
+# Verificar las citas de un texto (la transcripción literal, entre comillas: sale en verde)
+llamar verificar_citas '{"texto":"Conforme al artículo 46-A del Código Fiscal de la Federación, \"Las autoridades fiscales deberán concluir la visita que se desarrolle en el domicilio fiscal de los contribuyentes o la revisión de la contabilidad de los mismos que se efectúe en las oficinas de las propias autoridades, dentro de un plazo máximo de doce meses contado a partir de que se notifique a los contribuyentes el inicio de las facultades de comprobación\".","fecha_del_hecho":"2026-06-30"}'

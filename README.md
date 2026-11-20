@@ -38,8 +38,10 @@ fiscal ni legal: informa qué dice la norma y qué han resuelto los tribunales.
 > *qué pasa con los clientes del despacho*: la cartera conciliada contra el SAT, de dónde sale cada cifra con sus
 > comprobantes, las observaciones con su evidencia, los [once criterios de auditoría del SAT](https://cumplida.com/criterios-de-auditoria-del-sat)
 > frente a cada contribuyente, la materialidad, los proveedores en listas, la defensa de un acto con los plazos contados,
-> el simulacro de auditoría y la estrategia. Para empezar: «Audite a un cliente» en [cumplida.com](https://cumplida.com),
-> prueba de 30 días, sin tarjeta y con Cumplida completa. Cómo audita: [metodología](https://cumplida.com/metodologia) ·
+> el simulacro de auditoría y la estrategia. Para empezar: «Audite un contribuyente sin costo» en
+> [cumplida.com](https://cumplida.com): un contribuyente sin costo, sin límite de tiempo; después, 14 días para toda la
+> cartera, sin tarjeta. La conexión por MCP no va incluida en el plan sin costo: $490 al mes por persona conectada
+> ([precios](https://cumplida.com/precios)). Cómo audita: [metodología](https://cumplida.com/metodologia) ·
 > [informe de ejemplo](https://cumplida.com/informe-de-ejemplo).
 
 Este repositorio documenta el servicio; el código del servidor no se publica.
@@ -418,7 +420,7 @@ idioma no se busca: la respuesta dice cómo repetirla en español.
 | Datos de la cartera conciliados contra el SAT, cifras calculadas y casos de defensa | No | Sí |
 | Criterios de auditoría del SAT frente a cada contribuyente, materialidad, simulacro y estrategia | No | Sí |
 | Costo | Gratuita, con límite de uso | $490 al mes por persona conectada, más IVA; el plan Completo incluye una ([precios](https://cumplida.com/precios)) |
-| Cómo empezar | Agregar la dirección | «Audite a un cliente» en [cumplida.com](https://cumplida.com): prueba de 30 días, sin tarjeta |
+| Cómo empezar | Agregar la dirección | «Audite un contribuyente sin costo» en [cumplida.com](https://cumplida.com): un contribuyente sin costo, sin límite de tiempo; después, 14 días para toda la cartera, sin tarjeta |
 
 Lo que agrega el conector del despacho, con detalle: [Cumplida/conector-del-despacho](https://github.com/Cumplida/conector-del-despacho).
 

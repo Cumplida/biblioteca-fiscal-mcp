@@ -33,8 +33,10 @@ it reports what the law says and what the courts have held.
 > happening with the firm's clients*: the portfolio reconciled against the SAT, where each figure comes from with its
 > invoices, tax findings with their evidence, the SAT's eleven audit-selection criteria applied to each taxpayer,
 > substance (materialidad), suppliers on SAT lists, the defense of an authority act with deadlines counted, an audit
-> drill and tax strategy. To start: «Audite a un cliente» at [cumplida.com](https://cumplida.com), a 30-day trial with
-> no card. (The site's methodology and sample report are in Spanish.)
+> drill and tax strategy. To start: «Audit one taxpayer at no cost» at [cumplida.com](https://cumplida.com/en): one
+> taxpayer at no cost, with no time limit; then 14 days for your whole roster, no card. The MCP connection is not
+> included at no cost; it is paid per connected person ([pricing](https://cumplida.com/precios)). (The site's
+> methodology and sample report are in Spanish.)
 
 This repository documents the service; the server code is not published.
 

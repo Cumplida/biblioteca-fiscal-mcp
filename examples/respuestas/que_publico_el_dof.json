@@ -1,0 +1,178 @@
+{
+  "_nota": "Respuesta real del conector público (https://mcp.cumplida.com/mcp, versión 1.6.1), consultada el 2026-11-19. Textos largos y listas recortados con […]. Método: tools/call.",
+  "herramienta": "que_publico_el_dof",
+  "argumentos": {
+    "consulta": "reforma fiscal 2027"
+  },
+  "respuesta": {
+    "paquete": {
+      "anio": 2027,
+      "desde": "2026-09-01",
+      "hasta": "2026-12-31",
+      "leyes": [
+        "LIF",
+        "LISR",
+        "[… 5 más en la respuesta completa]"
+      ]
+    },
+    "total_de_publicaciones": 3,
+    "pagina": 1,
+    "paginas": 1,
+    "publicaciones": [
+      {
+        "codigo_dof": "5803757",
+        "titulo": "Decreto por el que se expide la Ley de Ingresos de la Federación para el Ejercicio Fiscal de 2027.",
+        "fecha_dof": "2026-11-13",
+        "tipo": "DECRETO",
+        "url_dof": "https://dof.gob.mx/nota_to_doc.php?codnota=5803757",
+        "url": "https://cumplida.com/cambios-de-ley/2026-11-13/dof-5803757",
+        "rige_desde": "2027-01-01",
+        "con_texto_aprobado": 56,
+        "sin_texto_aprobado_a_la_vista": 0,
+        "mostradas": {
+          "desde": 0,
+          "cuantas": 10,
+          "de": 56
+        },
+        "disposiciones": [
+          {
+            "clave": "LIF:1",
+            "nombre": "artículo 1 de la LIF",
+            "ordenamiento": "LIF",
+            "accion": "ALTA",
+            "en_palabras": "texto nuevo",
+            "rige_desde": "2027-01-01",
+            "entrada_en_vigor": "2027-01-01",
+            "diferida": false,
+            "aun_no_rige": true,
+            "version_id": "cmwg2x5io00t55wo9r0xnmq8v",
+            "url": "https://cumplida.com/biblioteca/ley/lif/1?fecha=2027-01-01",
+            "llamadas": [
+              {
+                "herramienta": "leer_disposicion",
+                "argumentos": {
+                  "version_id": "cmwg2x5io00t55wo9r0xnmq8v"
+                }
+              },
+              {
+                "herramienta": "que_cambio_en_la_norma",
+                "argumentos": {
+                  "referencia": "LIF 1",
+                  "fecha": "2027-01-01"
+                }
+              }
+            ]
+          },
+          {
+            "clave": "LIF:2",
+            "nombre": "artículo 2 de la LIF",
+            "ordenamiento": "LIF",
+            "accion": "ALTA",
+            "en_palabras": "texto nuevo",
+            "rige_desde": "2027-01-01",
+            "entrada_en_vigor": "2027-01-01",
+            "diferida": false,
+            "aun_no_rige": true,
+            "version_id": "cmwg2x5k300t75wo9uk2v7ubp",
+            "url": "https://cumplida.com/biblioteca/ley/lif/2?fecha=2027-01-01",
+            "llamadas": [
+              {
+                "herramienta": "leer_disposicion",
+                "argumentos": {
+                  "version_id": "cmwg2x5k300t75wo9uk2v7ubp"
+                }
+              },
+              {
+                "herramienta": "que_cambio_en_la_norma",
+                "argumentos": {
+                  "referencia": "LIF 2",
+                  "fecha": "2027-01-01"
+                }
+              }
+            ]
+          },
+          "[… 8 más en la respuesta completa]"
+        ]
+      },
+      {
+        "codigo_dof": "5803758",
+        "titulo": "Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Impuesto sobre la Renta y se expiden disposiciones de vigencia transitoria.",
+        "fecha_dof": "2026-11-13",
+        "tipo": "DECRETO",
+        "url_dof": "https://dof.gob.mx/nota_to_doc.php?codnota=5803758",
+        "url": "https://cumplida.com/cambios-de-ley/2026-11-13/dof-5803758",
+        "rige_desde": "2027-01-01",
+        "con_texto_aprobado": 31,
+        "sin_texto_aprobado_a_la_vista": 0,
+        "mostradas": {
+          "desde": 0,
+          "cuantas": 10,
+          "de": 31
+        },
+        "disposiciones": [
+          {
+            "clave": "LISR:22",
+            "nombre": "artículo 22 de la LISR",
+            "ordenamiento": "LISR",
+            "accion": "REFORMA",
+            "en_palabras": "reforma",
+            "rige_desde": "2027-01-01",
+            "entrada_en_vigor": "2027-01-01",
+            "diferida": false,
+            "aun_no_rige": true,
+            "version_id": "cmwf3sjmk022h01rsh6kzy3a0",
+            "url": "https://cumplida.com/biblioteca/ley/lisr/22?fecha=2027-01-01",
+            "llamadas": [
+              {
+                "herramienta": "leer_disposicion",
+                "argumentos": {
+                  "version_id": "cmwf3sjmk022h01rsh6kzy3a0"
+                }
+              },
+              {
+                "herramienta": "que_cambio_en_la_norma",
+                "argumentos": {
+                  "referencia": "LISR 22",
+                  "fecha": "2027-01-01"
+                }
+              }
+            ]
+          },
+          {
+            "clave": "LISR:28",
+            "nombre": "artículo 28 de la LISR",
+            "ordenamiento": "LISR",
+            "accion": "REFORMA",
+            "en_palabras": "reforma",
+            "rige_desde": "2027-01-01",
+            "entrada_en_vigor": "2027-01-01",
+            "diferida": false,
+            "aun_no_rige": true,
+            "version_id": "cmwf3sjpm022r01rsogh6ydj9",
+            "url": "https://cumplida.com/biblioteca/ley/lisr/28?fecha=2027-01-01",
+            "llamadas": [
+              {
+                "herramienta": "leer_disposicion",
+                "argumentos": {
+                  "version_id": "cmwf3sjpm022r01rsogh6ydj9"
+                }
+              },
+              {
+                "herramienta": "que_cambio_en_la_norma",
+                "argumentos": {
+                  "referencia": "LISR 28",
+                  "fecha": "2027-01-01"
+                }
+              }
+            ]
+          },
+          "[… 8 más en la respuesta completa]"
+        ]
+      },
+      "[… 1 más en la respuesta completa]"
+    ],
+    "atribucion": "Fuente: Biblioteca fiscal de Cumplida, edición abierta · cumplida.com",
+    "aviso_legal": "Información de consulta; no constituye asesoría fiscal ni legal.",
+    "consultado_el": "2026-11-19T18:21:21-06:00"
+  }
+}

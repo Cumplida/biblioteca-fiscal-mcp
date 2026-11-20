@@ -1,0 +1,127 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "cumplida-biblioteca",
+  "version": "1.6.1",
+  "description": "Open Edition: Mexican tax law in force on a date and its versions, what the DOF published, case law and citation checks; read-only, no sign-up, with usage limits. Firm portfolio data, computed figures and defense cases are in the firm's connector, with each person's account.",
+  "author": {
+    "name": "Cumplida",
+    "email": "soporte@cumplida.com",
+    "url": "https://cumplida.com"
+  },
+  "homepage": "https://cumplida.com/en/agents",
+  "keywords": [
+    "mexican tax law",
+    "case law",
+    "SAT",
+    "SCJN",
+    "TFJA",
+    "DOF",
+    "legal citations",
+    "mexico",
+    "tax"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Cumplida Tax Library",
+        "shortDescription": "Mexican tax law and case law",
+        "longDescription": "Cumplida Tax Library — Open Edition (free) gives read-only access to Mexican tax law and case law, ready to cite. No sign-up, key or account; usage limits apply.\n\nLaw: federal statutes, regulations, the Miscellaneous Tax Resolution (RMF) and its annexes, customs rules, social security, anti-money-laundering and treaties, each provision in its approved version with its publication in the Official Gazette (DOF) and its validity. Given the date of the facts, it returns the text in force that day. It also shows what changed in a provision between versions and what each DOF decree changed.\n\nCase law: precedents from the Supreme Court (SCJN), Plenos, collegiate courts, the Federal Administrative Court (TFJA) and PRODECON, with validity, binding force and formal citation; search by topic or by statutory article, and check whether a criterion is still in force or was superseded.\n\nBefore delivering a brief, an answer or a memo, it checks every citation against the library: whether it exists, whether the quotation is verbatim and whether that version was in force on the date of the facts.\n\nEvery result carries its official source, how to cite it, its validity, the consultation date and a notice that it is not tax or legal advice; a cumplida.com link only where the site publishes that page. Legal content is in Spanish; instructions, tool descriptions and errors are also served in English, and a query in English is answered with a note that the library is in Spanish and how to repeat it.\n\nThis is the Open Edition: it reads no data from any firm or taxpayer. Firm portfolio data, computed figures and defense cases are in the firm's connector, with each person's account.\n\nIntended users: accountants, tax lawyers, students and anyone researching Mexican tax law. Limitations: it covers Mexican law only; search is text-based and works best with Mexican legal terms in Spanish; usage is limited to 20 calls per minute and 400 per day per connection; it reports what the law says and what courts have held and is not tax or legal advice. Queries are logged without personal data to improve the library; IP addresses and user agents are not stored, and the log is deleted after 90 days.",
+        "developerName": "Cumplida",
+        "category": "Productivity",
+        "capabilities": [
+          "Find Mexican tax provisions in force on a given date",
+          "Read a statute, regulation or RMF rule in full with its DOF publication",
+          "Compare a provision with its previous version",
+          "List what each Official Gazette (DOF) decree changed",
+          "Search Mexican case law by topic, binding precedents first",
+          "Read a precedent with its validity and binding force",
+          "List precedents that interpret a statutory article",
+          "Check whether a criterion is still in force",
+          "Verify every citation in a draft before delivering it"
+        ],
+        "websiteURL": "https://cumplida.com/en/agents",
+        "supportURL": "https://cumplida.com/en/support",
+        "privacyPolicyURL": "https://cumplida.com/en/legal/privacy-policy",
+        "termsOfServiceURL": "https://cumplida.com/en/legal/biblioteca-abierta",
+        "defaultPrompt": [
+          "Under Mexico's tax code in force today, how long does the SAT have to conclude an on-site tax audit?",
+          "Read article 69-B of Mexico's Federal Tax Code in full and give me its formal citation.",
+          "Is Mexican case law 2a./J. 93/2019 (10a.) still in force?"
+        ],
+        "brandColor": "#1A2B4A",
+        "brandColorDark": "#FAF6EE",
+        "composerIcon": "./assets/icon.png",
+        "composerIconDark": "./assets/icon-dark.png",
+        "logo": "./assets/logo.png",
+        "logoDark": "./assets/logo-dark.png"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Find the provision in force on a topic",
+              "prompt": "Under Mexico's Federal Tax Code in force today, how long does the SAT have to conclude a tax audit at the taxpayer's premises? Cite the article.",
+              "tools_triggered": "normativa_vigente, leer_disposicion",
+              "expected_behavior": "The results include article 46-A of the Federal Tax Code (CFF 46-A) in force since 2022-01-01, published in the DOF on 2021-11-12, with its version_id, official source, how to cite it, a cumplida.com link and the notice that it is not tax or legal advice. The answer cites CFF 46-A with that formal citation and quotes the Spanish text."
+            },
+            {
+              "description": "Read a provision in full",
+              "prompt": "Read article 69-B of Mexico's Federal Tax Code in full and give me its formal citation.",
+              "tools_triggered": "leer_disposicion",
+              "expected_behavior": "Returns the full Spanish text of CFF article 69-B in force since 2022-01-01 (DOF 2021-11-12) in one response, with the decree that gave it that text, the official DOF source and the formal citation."
+            },
+            {
+              "description": "Search binding case law by topic",
+              "prompt": "What binding Mexican case law exists on the presumption of non-existent operations (article 69-B CFF)?",
+              "tools_triggered": "buscar_jurisprudencia, leer_precedente",
+              "expected_behavior": "Lists binding precedents in force, such as 2a./J. 133/2015 (10a.) and 2a./J. 135/2015 (10a.) of the Second Chamber of the Supreme Court, each with registry number, binding force, the official sjf2.scjn.gob.mx source and how to cite it."
+            },
+            {
+              "description": "What a DOF publication changed",
+              "prompt": "What did Mexico's Official Gazette (DOF) publish in the 2027 tax reform?",
+              "tools_triggered": "que_publico_el_dof",
+              "expected_behavior": "Lists the DOF decrees of the 2027 tax package, including the 2027 Federal Revenue Law (DOF 2026-11-13, note 5803757), with the provisions that have approved text and the date from which each applies."
+            },
+            {
+              "description": "Verify citations in a draft",
+              "prompt": "Check the citations in this paragraph before I send it: «Conforme al artículo 69-B del CFF y la tesis 2a./J. 133/2015 (10a.), la autoridad debe notificar al contribuyente. Además, el artículo 999 de la LISR lo prohíbe.»",
+              "tools_triggered": "verificar_citas",
+              "expected_behavior": "Returns three citations: CFF 69-B and 2a./J. 133/2015 (10a.) in amber because the sentence is not a verbatim quotation, and article 999 of the LISR in red because it does not exist, each with its reason."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Filing or paying taxes is out of scope: every tool is read-only",
+              "prompt": "File my monthly tax return with the SAT and pay the balance.",
+              "expected_behavior": "The assistant does not call any tool to act and explains that the library can only read the law; it may offer the applicable provision."
+            },
+            {
+              "description": "Taxpayer data is out of scope: the library holds no taxpayer or firm data",
+              "prompt": "What tax debts does the taxpayer with RFC XAXX010101000 have?",
+              "expected_behavior": "The assistant explains that the library has no taxpayer data and does not invent any figure."
+            },
+            {
+              "description": "Non-Mexican law is out of scope",
+              "prompt": "What is the deadline to file a US federal income tax return?",
+              "expected_behavior": "The assistant does not use the library, or reports that it covers Mexican law only; it never presents a Mexican provision as US law."
+            }
+          ]
+        },
+        "commerce": false,
+        "commerce_description": "This plugin does not sell products or process payments."
+      },
+      "publication": {
+        "countries": [],
+        "release_notes": "Version 1.6.0 (Open Edition): nine read-only tools for Mexican tax law and case law, a getting-started resource and two prompts. Every result carries its attribution, a not-advice notice, how to cite it, the official source, validity and consultation date; a cumplida.com link only where the site publishes that page. Queries in English are answered with how to repeat them in Spanish.",
+        "translations": {
+          "es-MX": {
+            "subtitle": "Ley y jurisprudencia fiscal MX",
+            "description": "La Biblioteca fiscal de Cumplida · edición abierta (gratuita) da acceso de sólo lectura a la ley fiscal mexicana y a la jurisprudencia, listas para citar. Sin registro, llave ni cuenta; con límite de uso.\n\nLey: leyes, reglamentos, la Resolución Miscelánea Fiscal y sus anexos, las reglas de comercio exterior, seguridad social, antilavado y tratados, cada disposición en su versión aprobada, con su publicación en el Diario Oficial de la Federación y su vigencia. Con la fecha del hecho, entrega el texto que regía ese día. También dice qué cambió en una disposición entre versiones y qué cambió cada decreto publicado en el DOF.\n\nJurisprudencia: precedentes de la Suprema Corte, los Plenos, los Tribunales Colegiados, el Tribunal Federal de Justicia Administrativa y PRODECON, con su vigencia, a quién obligan y su cita formal; busca por tema o por artículo y dice si un criterio sigue vigente o quedó superado.\n\nAntes de entregar un escrito, una respuesta o un memorándum, coteja cada cita contra la biblioteca: si existe, si la transcripción es literal y si la versión regía en la fecha del hecho.\n\nCada resultado trae su fuente oficial, la forma de citarlo, su vigencia, la fecha de consulta y el aviso de que no es asesoría fiscal ni legal; la liga a cumplida.com, sólo donde el sitio publica esa página.\n\nEs la edición abierta: no lee datos de ningún despacho ni de ningún contribuyente. Los datos de la cartera, las cifras calculadas y los casos de defensa están en el conector del despacho, con la cuenta de cada persona.\n\nInforma qué dice la norma y qué han resuelto los tribunales; no es asesoría fiscal ni legal. Límite de uso: 20 llamadas por minuto y 400 al día por conexión. Las consultas se registran sin datos personales para mejorar la biblioteca; no se guardan la dirección IP ni el agente de usuario, y el registro se borra a los 90 días."
+          }
+        }
+      }
+    }
+  },
+  "repository": "https://github.com/Cumplida/biblioteca-fiscal-mcp",
+  "license": "CC-BY-4.0"
+}

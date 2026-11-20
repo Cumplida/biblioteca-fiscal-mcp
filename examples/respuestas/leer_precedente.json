@@ -1,0 +1,85 @@
+{
+  "_nota": "Respuesta real del conector público (https://mcp.cumplida.com/mcp, versión 1.6.1), consultada el 2026-11-19. Textos largos y listas recortados con […]. Método: tools/call.",
+  "herramienta": "leer_precedente",
+  "argumentos": {
+    "referencia": "2a./J. 93/2019 (10a.)"
+  },
+  "respuesta": {
+    "clave": "SJF:2020265",
+    "numero": "2a./J. 93/2019 (10a.)",
+    "tipo": "JURISPRUDENCIA",
+    "rubro": "PRESUNCIÓN DE INEXISTENCIA DE OPERACIONES. PLAZO PARA DECIDIR EN DEFINITIVA SOBRE LA SITUACIÓN JURÍDICA DE LOS CONTRIBUYENTES QUE SE UBICAN EN EL SUPUESTO DEL PRIMER PÁRRAFO DEL ARTÍCULO 69-B DEL CÓDIGO FISCAL DE LA FEDERACIÓN (SISTEMA NORMATIVO VIGENTE EN 2016 Y 2017).",
+    "organo": "Segunda Sala",
+    "epoca": "Décima Época",
+    "vigencia_del_criterio": "VIGENTE",
+    "obligatoriedad": "OBLIGATORIA",
+    "obliga_a": "a todos los órganos jurisdiccionales salvo el Pleno y la otra Sala de la SCJN (Ley de Amparo, art. 217)",
+    "en_duda": false,
+    "publicada": "2019-07-05",
+    "obligatoria_desde": "2019-07-08",
+    "url": null,
+    "fuente_oficial": "https://sjf2.scjn.gob.mx/detalle/tesis/2020265",
+    "como_citar": "Registro digital: 2020265\nInstancia: Suprema Corte de Justicia de la Nación\nÓrgano: Segunda Sala\nÉpoca: Décima Época\nMaterias: Administrativa\nTesis: 2a./J. 93/2019 (10a.)\nTipo: Jurisprudencia",
+    "vigencia": "VIGENTE; obligatoria (obliga a todos los órganos jurisdiccionales salvo el Pleno y la otra Sala de la SCJN (Ley de Amparo, art. 217))",
+    "dice_de_otros": [
+      {
+        "tipo": "CITA",
+        "clave": "LLAVE:XXX.3O.2A",
+        "numero": null,
+        "rubro": null,
+        "vigencia_del_criterio": null,
+        "efectos_desde": null,
+        "pasaje": "[…] Tesis y criterio contendientes: Tesis XXX.3o.2 A (10a.), de título y subtítulo: \"PRESUNCIÓN DE OPERACIONES INEXISTE […]",
+        "estado": "confirmada",
+        "url": null
+      },
+      {
+        "tipo": "INTERPRETA",
+        "clave": "CFF:69-B",
+        "numero": null,
+        "rubro": null,
+        "vigencia_del_criterio": null,
+        "efectos_desde": null,
+        "pasaje": "ARTÍCULO 69-B DEL CÓDIGO FISCAL DE LA FEDERACIÓN",
+        "estado": "confirmada",
+        "url": null
+      }
+    ],
+    "lo_que_dicen_de_el": [
+      {
+        "tipo": "CITA",
+        "clave": "PJF:33120107-11",
+        "numero": "AD 481/2023",
+        "rubro": "Amparo Directo 481/2023 del Vigésimo Primer Tribunal Colegiado en Materia Administrativa del Primer Circuito: niega el amparo. Presunción de inexistencia de operaciones 69-B del Código Fiscal de la Federación / constitucionalidad de leyes",
+        "vigencia_del_criterio": "AISLADA",
+        "efectos_desde": null,
+        "pasaje": "emuestra que es infundada la violación formal alegada, pues la sala responsable sí atendió el décimo concepto de impugnación. 52. Aunado a que la quejosa no controvierte dichas consideraciones por vicios propios. 53. Concepto de violación inoperante Versión 54. En el primer concepto de violación la parte quejosa afirma […]",
+        "estado": "confirmada",
+        "url": null
+      },
+      {
+        "tipo": "CITA",
+        "clave": "PJF:33120107-11",
+        "numero": "AD 481/2023",
+        "rubro": "Amparo Directo 481/2023 del Vigésimo Primer Tribunal Colegiado en Materia Administrativa del Primer Circuito: niega el amparo. Presunción de inexistencia de operaciones 69-B del Código Fiscal de la Federación / constitucionalidad de leyes",
+        "vigencia_del_criterio": "AISLADA",
+        "efectos_desde": null,
+        "pasaje": " separando oraciones sintácticamente independientes entre las que existe relación semántica. Suprime número de oficio En suma, el precepto cuestionado lo que regula es cómo ha de practicarse la notificación que resuelva en definitiva sobre la situación jurídica de los contribuyentes; pero no establece en el plano de le […]",
+        "estado": "confirmada",
+        "url": null
+      },
+      "[… 8 más en la respuesta completa]"
+    ],
+    "articulos": [
+      "CFF:69-B",
+      "RMF:1.4"
+    ],
+    "desde": 0,
+    "hasta": 3486,
+    "largo": 3486,
+    "texto": "PRESUNCIÓN DE INEXISTENCIA DE OPERACIONES. PLAZO PARA DECIDIR EN DEFINITIVA SOBRE LA SITUACIÓN JURÍDICA DE LOS CONTRIBUYENTES QUE SE UBICAN EN EL SUPUESTO DEL PRIMER PÁRRAFO DEL ARTÍCULO 69-B DEL CÓDIGO FISCAL DE LA FEDERACIÓN (SISTEMA NORMATIVO VIGENTE EN 2016 Y 2017). De conformidad con el sistema normativo integrado […]",
+    "atribucion": "Fuente: Biblioteca fiscal de Cumplida, edición abierta · cumplida.com",
+    "aviso_legal": "Información de consulta; no constituye asesoría fiscal ni legal.",
+    "consultado_el": "2026-11-19T18:21:51-06:00"
+  }
+}

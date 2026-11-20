@@ -1,0 +1,19 @@
+{
+  "name": "cumplida-biblioteca",
+  "version": "1.6.1",
+  "description": "Cumplida Tax Library — Open Edition (free): Mexican tax law in force on a date and its versions, what the DOF published, case law and citation checks. Read-only, no sign-up, with usage limits.",
+  "author": {
+    "name": "Cumplida",
+    "email": "soporte@cumplida.com"
+  },
+  "homepage": "https://cumplida.com/en/agents",
+  "repository": "https://github.com/Cumplida/biblioteca-fiscal-mcp",
+  "license": "CC-BY-4.0",
+  "keywords": ["mexican tax law", "case law", "SAT", "SCJN", "TFJA", "DOF", "legal citations", "mexico", "tax"],
+  "logo": "assets/icon-512.png",
+  "mcpServers": {
+    "cumplida-biblioteca": {
+      "url": "https://mcp.cumplida.com/mcp"
+    }
+  }
+}

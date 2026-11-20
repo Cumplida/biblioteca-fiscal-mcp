@@ -1,0 +1,140 @@
+{
+  "_nota": "Respuesta real del conector público (https://mcp.cumplida.com/mcp, versión 1.6.1), consultada el 2026-11-19. Textos largos y listas recortados con […]. Método: tools/call.",
+  "herramienta": "normativa_vigente",
+  "argumentos": {
+    "consulta": "plazo para concluir una visita domiciliaria",
+    "limite": 2
+  },
+  "respuesta": {
+    "fecha": "2026-11-19",
+    "fecha_elegida_por": "hoy",
+    "disposiciones": [
+      {
+        "version_id": "cmufn1rc301lutznetjxnh4ge",
+        "clave": "CFF:42",
+        "referencia": "42",
+        "documento": "CFF",
+        "rotulo": "",
+        "nivel": "ley",
+        "vigente_desde": "2026-01-01",
+        "vigente_hasta": null,
+        "derogada": false,
+        "publicacion": {
+          "titulo": "CÓDIGO FISCAL DE LA FEDERACIÓN — texto vigente, última reforma DOF 2026-04-09",
+          "fecha": "2026-04-09",
+          "fuente": "DIPUTADOS",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/CFF.doc"
+        },
+        "texto": "Artículo 42. Las autoridades fiscales a fin de comprobar que los contribuyentes, los responsables solidarios, los terceros con ellos relacionados, los asesores fiscales, las instituciones financieras; las fiduciarias, los fideicomitentes o los fideicomisarios, en el caso de los fideicomisos, y las partes contratantes o […]",
+        "largo": 11322,
+        "sigue_con": "leer_disposicion con su version_id",
+        "decreto": {
+          "titulo": "Decreto por el que se reforman, adicionan y derogan diversas disposiciones del Código Fiscal de la Federación.",
+          "fecha_dof": "2025-11-07",
+          "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5772358&fecha=07/11/2025"
+        },
+        "tomado_de": {
+          "titulo": "CÓDIGO FISCAL DE LA FEDERACIÓN — texto vigente, última reforma DOF 2026-04-09",
+          "fecha": "2026-04-09",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/CFF.doc"
+        },
+        "url": "https://cumplida.com/biblioteca/ley/cff/42?fecha=2026-11-19",
+        "fuente_oficial": "https://www.dof.gob.mx/nota_detalle.php?codigo=5772358&fecha=07/11/2025",
+        "como_citar": "Artículo 42 del Código Fiscal de la Federación, en su texto vigente desde el 1 de enero de 2026 (publicado el 7 de noviembre de 2025 en el Diario Oficial de la Federación).",
+        "vigencia": "vigente desde el 2026-01-01; texto dado por Decreto por el que se reforman, adicionan y derogan diversas disposiciones del Código Fiscal de la Federación. (DOF del 2025-11-07); texto tomado de la compilación CÓDIGO FISCAL DE LA FEDERACIÓN — texto vigente, última reforma DOF 2026-04-09 (2026-04-09)"
+      },
+      {
+        "version_id": "cmufn207r01mxtzne6ykzz4no",
+        "clave": "CFF:46-A",
+        "referencia": "46-A",
+        "documento": "CFF",
+        "rotulo": "",
+        "nivel": "ley",
+        "vigente_desde": "2022-01-01",
+        "vigente_hasta": null,
+        "derogada": false,
+        "publicacion": {
+          "titulo": "CÓDIGO FISCAL DE LA FEDERACIÓN — texto vigente, última reforma DOF 2026-04-09",
+          "fecha": "2026-04-09",
+          "fuente": "DIPUTADOS",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/CFF.doc"
+        },
+        "texto": "Artículo 46-A. Las autoridades fiscales deberán concluir la visita que se desarrolle en el domicilio fiscal de los contribuyentes o la revisión de la contabilidad de los mismos que se efectúe en las oficinas de las propias autoridades, dentro de un plazo máximo de doce meses contado a partir de que se notifique a los c […]",
+        "largo": 4292,
+        "sigue_con": "leer_disposicion con su version_id",
+        "decreto": {
+          "titulo": "Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Impuesto sobre la Renta, de la Ley del Impuesto al Valor Agregado, de la Ley del Impuesto Especial sobre Producción y Servicios, de la Ley Federal del Impuesto sobre Automóviles Nuevos, del Código Fiscal de la Federación y otros or […]",
+          "fecha_dof": "2021-11-12",
+          "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5635286&fecha=12/11/2021"
+        },
+        "tomado_de": {
+          "titulo": "CÓDIGO FISCAL DE LA FEDERACIÓN — texto vigente, última reforma DOF 2026-04-09",
+          "fecha": "2026-04-09",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/CFF.doc"
+        },
+        "url": "https://cumplida.com/biblioteca/ley/cff/46-A?fecha=2026-11-19",
+        "fuente_oficial": "https://www.dof.gob.mx/nota_detalle.php?codigo=5635286&fecha=12/11/2021",
+        "como_citar": "Artículo 46-A del Código Fiscal de la Federación, en su texto vigente desde el 1 de enero de 2022 (publicado el 12 de noviembre de 2021 en el Diario Oficial de la Federación).",
+        "vigencia": "vigente desde el 2022-01-01; texto dado por Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Impuesto sobre la Renta, de la Ley del Impuesto al Valor Agregado, de la Ley del Impuesto Especial sobre Producción y Servicios, de la Ley Federal del Impuesto sobre Automóviles Nuevos, d […]"
+      },
+      "[… 3 más en la respuesta completa]"
+    ],
+    "reenvios": [
+      {
+        "version_id": "cmufn6avx027stzne5w7igti6",
+        "clave": "CFF:134",
+        "referencia": "134",
+        "documento": "CFF",
+        "rotulo": "",
+        "nivel": "ley",
+        "vigente_desde": "2020-01-01",
+        "vigente_hasta": null,
+        "derogada": false,
+        "publicacion": {
+          "titulo": "CÓDIGO FISCAL DE LA FEDERACIÓN — texto vigente, última reforma DOF 2026-04-09",
+          "fecha": "2026-04-09",
+          "fuente": "DIPUTADOS",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/CFF.doc"
+        },
+        "texto": "Artículo 134.- Las notificaciones de los actos administrativos se harán:\n\nI.\tPor buzón tributario, personalmente o por correo certificado, cuando se trate de citatorios, requerimientos, solicitudes de informes o documentos y de actos administrativos que puedan ser recurridos.\n\nLa notificación electrónica de documentos […]",
+        "largo": 3932,
+        "sigue_con": "leer_disposicion con su version_id",
+        "url": "https://cumplida.com/biblioteca/ley/cff/134?fecha=2026-11-19",
+        "fuente_oficial": "https://www.diputados.gob.mx/LeyesBiblio/doc/CFF.doc",
+        "como_citar": "Artículo 134 del Código Fiscal de la Federación, en su texto vigente desde el 1 de enero de 2020 (tomado de CÓDIGO FISCAL DE LA FEDERACIÓN — texto vigente, última reforma DOF 2026-04-09, de la Cámara de Diputados, publicado el 9 de abril de 2026).",
+        "vigencia": "vigente desde el 2020-01-01; texto tomado de CÓDIGO FISCAL DE LA FEDERACIÓN — texto vigente, última reforma DOF 2026-04-09 (2026-04-09); el decreto del DOF que le dio este texto no se leyó en esta consulta",
+        "remite_desde": "CFF:42"
+      },
+      {
+        "version_id": "cmufn7mun02f6tznedrgadbft",
+        "clave": "CFF:197",
+        "referencia": "197",
+        "documento": "CFF",
+        "rotulo": "",
+        "nivel": "ley",
+        "vigente_desde": "2020-01-01",
+        "vigente_hasta": null,
+        "derogada": false,
+        "publicacion": {
+          "titulo": "CÓDIGO FISCAL DE LA FEDERACIÓN — texto vigente, última reforma DOF 2026-04-09",
+          "fecha": "2026-04-09",
+          "fuente": "DIPUTADOS",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/CFF.doc"
+        },
+        "texto": "Artículo 197. Los asesores fiscales se encuentran obligados a revelar los esquemas reportables generalizados y personalizados a que se refiere este Capítulo al Servicio de Administración Tributaria.\n\nSe entiende por asesor fiscal cualquier persona física o moral que, en el curso ordinario de su actividad realice activi […]",
+        "largo": 5893,
+        "sigue_con": "leer_disposicion con su version_id",
+        "url": "https://cumplida.com/biblioteca/ley/cff/197?fecha=2026-11-19",
+        "fuente_oficial": "https://www.diputados.gob.mx/LeyesBiblio/doc/CFF.doc",
+        "como_citar": "Artículo 197 del Código Fiscal de la Federación, en su texto vigente desde el 1 de enero de 2020 (tomado de CÓDIGO FISCAL DE LA FEDERACIÓN — texto vigente, última reforma DOF 2026-04-09, de la Cámara de Diputados, publicado el 9 de abril de 2026).",
+        "vigencia": "vigente desde el 2020-01-01; texto tomado de CÓDIGO FISCAL DE LA FEDERACIÓN — texto vigente, última reforma DOF 2026-04-09 (2026-04-09); el decreto del DOF que le dio este texto no se leyó en esta consulta",
+        "remite_desde": "CFF:42"
+      }
+    ],
+    "no_encontradas": [],
+    "puede_haber_mas": true,
+    "atribucion": "Fuente: Biblioteca fiscal de Cumplida, edición abierta · cumplida.com",
+    "aviso_legal": "Información de consulta; no constituye asesoría fiscal ni legal.",
+    "consultado_el": "2026-11-19T18:21:18-06:00"
+  }
+}

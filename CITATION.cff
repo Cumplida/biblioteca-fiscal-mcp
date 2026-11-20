@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Si usa esta biblioteca, cítela como se indica. / If you use this library, please cite it as below."
+type: software
+title: "Biblioteca fiscal de Cumplida · edición abierta (gratuita)"
+abstract: >-
+  Servidor MCP de sólo lectura con la ley fiscal mexicana por versión aprobada, con su publicación en el DOF y su
+  vigencia, y precedentes de la SCJN, los Plenos, los Tribunales Colegiados, el TFJA y PRODECON con su vigencia,
+  a quién obligan y su cita formal.
+authors:
+  - name: Cumplida
+    website: "https://cumplida.com"
+    email: hola@cumplida.com
+    city: Zapopan
+    region: Jalisco
+    country: MX
+version: 1.6.1
+url: "https://mcp.cumplida.com/mcp"
+repository-code: "https://github.com/Cumplida/biblioteca-fiscal-mcp"
+license: CC-BY-4.0
+keywords:
+  - ley fiscal
+  - México
+  - SAT
+  - jurisprudencia
+  - DOF
+  - MCP

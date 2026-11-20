@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Soporte del conector
+    url: https://cumplida.com/soporte
+    about: Alcance, límites y contacto (soporte@cumplida.com).
+  - name: Conector del despacho (con cuenta)
+    url: https://github.com/Cumplida/conector-del-despacho
+    about: La cartera del despacho, las cifras y los casos de defensa, con la cuenta de cada persona.

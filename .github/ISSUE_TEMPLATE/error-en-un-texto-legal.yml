@@ -1,0 +1,39 @@
+name: Error en un texto legal
+description: Una disposición o un precedente con texto, vigencia o cita distintos de la fuente oficial.
+title: "[Texto legal] "
+labels: ["texto legal"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por reportarlo. No incluya datos personales ni de contribuyentes. Para una vulnerabilidad, use SECURITY.md.
+  - type: input
+    id: referencia
+    attributes:
+      label: Disposición o precedente
+      description: «CFF 69-B», «regla 2.7.1.21», «2a./J. 93/2019 (10a.)»
+    validations:
+      required: true
+  - type: input
+    id: fecha
+    attributes:
+      label: Fecha consultada (AAAA-MM-DD)
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: Qué está mal
+      options:
+        - El texto no coincide con la fuente oficial
+        - La vigencia o la versión
+        - La cita formal
+        - La vigencia u obligatoriedad de un precedente
+        - Otro
+    validations:
+      required: true
+  - type: textarea
+    id: detalle
+    attributes:
+      label: Detalle y fuente oficial
+      description: Lo que devolvió el conector, lo que dice la fuente oficial y la liga (DOF, Semanario Judicial, TFJA, PRODECON).
+    validations:
+      required: true

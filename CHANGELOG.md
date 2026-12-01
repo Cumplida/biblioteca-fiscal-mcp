@@ -5,6 +5,14 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/); v
 (herramientas, parámetros, campos de los resultados, límites y documentos públicos). El contenido de la biblioteca
 —leyes, reformas y precedentes— se actualiza de forma continua y no genera una versión.
 
+## Repositorio — 2026-12-01 (sin cambio del servidor)
+
+- Licencia del repositorio: MIT.
+- `ejemplos/` en lugar de `examples/`: un script con `curl` y otro con Python sin dependencias, y las respuestas de
+  las nueve herramientas consultadas otra vez el 2026-12-01.
+- `README.md` con la forma vigente de conectarlo en Claude, Claude Code, ChatGPT y Cursor, y un resumen en inglés;
+  `LISTADOS.md` con los pasos de alta en los directorios.
+
 ## [1.6.1] — 2026-11-17
 
 ### Cambiado

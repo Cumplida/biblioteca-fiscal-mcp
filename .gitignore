@@ -1,0 +1,14 @@
+# Notas locales que no se publican
+REPO.md
+
+# Llaves y fichas del registro oficial de MCP (mcp-publisher)
+*.pem
+.mcpregistry_*
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+__pycache__/
+*.pyc

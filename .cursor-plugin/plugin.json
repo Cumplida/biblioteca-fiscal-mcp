@@ -8,7 +8,7 @@
   },
   "homepage": "https://cumplida.com/en/agents",
   "repository": "https://github.com/Cumplida/biblioteca-fiscal-mcp",
-  "license": "CC-BY-4.0",
+  "license": "MIT",
   "keywords": ["mexican tax law", "case law", "SAT", "SCJN", "TFJA", "DOF", "legal citations", "mexico", "tax"],
   "logo": "assets/icon-512.png",
   "mcpServers": {

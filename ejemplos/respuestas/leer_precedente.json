@@ -1,0 +1,181 @@
+{
+  "_nota": "Respuesta real de https://mcp.cumplida.com/mcp (1.6.1) del 2026-12-01: el campo structuredContent, con textos y listas recortados ([…]).",
+  "clave": "SJF:2020265",
+  "numero": "2a./J. 93/2019 (10a.)",
+  "tipo": "JURISPRUDENCIA",
+  "rubro": "PRESUNCIÓN DE INEXISTENCIA DE OPERACIONES. PLAZO PARA DECIDIR EN DEFINITIVA SOBRE LA SITUACIÓN JURÍDICA DE LOS CONTRIBUYENTES QUE SE UBICAN EN EL SUPUESTO DEL PRIMER PÁRRAFO DEL ARTÍCULO 69-B DEL CÓDIGO FISCAL DE LA FEDERACIÓN (SISTEMA NORMATIVO VIGENTE EN 2016 Y 2017).",
+  "organo": "Segunda Sala",
+  "epoca": "Décima Época",
+  "vigencia_del_criterio": "VIGENTE",
+  "obligatoriedad": "OBLIGATORIA",
+  "obliga_a": "a todas las autoridades jurisdiccionales de la Federación y de las entidades federativas, salvo la propia Suprema Corte (Ley de Amparo, art. 217, primer párrafo); la estableció una Sala de la Suprema Corte antes del 8 de junio de 2021 y mantiene su obligatoriedad salvo que se interrumpa en los térmi […]",
+  "en_duda": false,
+  "publicada": "2019-07-05",
+  "obligatoria_desde": "2019-07-08",
+  "url": null,
+  "fuente_oficial": "https://sjf2.scjn.gob.mx/detalle/tesis/2020265",
+  "como_citar": "Registro digital: 2020265\nInstancia: Suprema Corte de Justicia de la Nación\nÓrgano: Segunda Sala\nÉpoca: Décima Época\nMaterias: Administrativa\nTesis: 2a./J. 93/2019 (10a.)\nTipo: Jurisprudencia",
+  "vigencia": "VIGENTE; obligatoria (obliga a todas las autoridades jurisdiccionales de la Federación y de las entidades federativas, salvo la propia Suprema Corte (Ley de Amparo, art. 217, primer párrafo); la estableció una Sala de la Suprema Corte antes del 8 de junio de 2021 y mantiene su obligatoriedad salvo q […]",
+  "huella": "35f7ca708b4fc980edc7ced3cf5c234cc4e3a620360e38886c6cfd701b09186c",
+  "facetas": [
+    {
+      "tipo": "ACTO",
+      "valor": "OPERACIONES_INEXISTENTES",
+      "origen": "REGLA",
+      "estado": "confirmada"
+    },
+    {
+      "tipo": "MEDIO",
+      "valor": "AMPARO_DIRECTO",
+      "origen": "REGLA",
+      "estado": "confirmada"
+    },
+    {
+      "tipo": "MATERIA",
+      "valor": "Administrativa",
+      "origen": "REGLA",
+      "estado": "confirmada"
+    },
+    "[… 1 más]"
+  ],
+  "dice_de_otros": [
+    {
+      "tipo": "CITA",
+      "clave": "LLAVE:XXX.3O.2A",
+      "numero": null,
+      "rubro": null,
+      "vigencia_del_criterio": null,
+      "efectos_desde": null,
+      "pasaje": "ido en esta tesis. Disidente: Alberto Pérez Dayán. Ponente: Eduardo Medina Mora I. Secretario: Juan Jaime González Varas. Tesis y criterio contendientes: Tesis XXX.3o.2 A (10a.), de título y subtítulo: \"PRESUNCIÓN DE OPERACIONES INEXISTE",
+      "estado": "confirmada",
+      "url": null
+    },
+    {
+      "tipo": "INTERPRETA",
+      "clave": "CFF:69-B",
+      "numero": null,
+      "rubro": null,
+      "vigencia_del_criterio": null,
+      "efectos_desde": null,
+      "pasaje": "ARTÍCULO 69-B DEL CÓDIGO FISCAL DE LA FEDERACIÓN",
+      "estado": "confirmada",
+      "url": null
+    }
+  ],
+  "lo_que_dicen_de_el": [
+    {
+      "tipo": "CITA",
+      "clave": "PJF:37221932-4",
+      "numero": "RF 12/2025",
+      "rubro": "Revisión Fiscal 12/2025 del Segundo Tribunal Colegiado en Materia Administrativa del Cuarto Circuito: revoca",
+      "vigencia_del_criterio": "AISLADA",
+      "efectos_desde": null,
+      "pasaje": " alegatos, documentos e información para desvirtuarla. Luego, una vez transcurridos esos quinceVersión días (o terminado el plazo de la prórroga si aquél la solicitó) la autoridad hacendaria tendrá un lapso de cincuenta días para contestar las defensas, valorar las pruebas, dictar la resolución defi […]",
+      "estado": "confirmada",
+      "url": null
+    },
+    {
+      "tipo": "CITA",
+      "clave": "PJF:37221932-4",
+      "numero": "RF 12/2025",
+      "rubro": "Revisión Fiscal 12/2025 del Segundo Tribunal Colegiado en Materia Administrativa del Cuarto Circuito: revoca",
+      "vigencia_del_criterio": "AISLADA",
+      "efectos_desde": null,
+      "pasaje": "r a la reforma del artículo 69-B publicada en el Diario Oficial de la Federación el veinticinco de junio de dos mil dieciocho. En consecuencia, sus consideraciones sobre el momento de inicio del plazo para resolver no pueden trasladarse automáticamente al régimen legal aplicable en dos mil veinte, c […]",
+      "estado": "confirmada",
+      "url": null
+    },
+    {
+      "tipo": "CITA",
+      "clave": "PJF:33120107-11",
+      "numero": "AD 481/2023",
+      "rubro": "Amparo Directo 481/2023 del Vigésimo Primer Tribunal Colegiado en Materia Administrativa del Primer Circuito: niega el amparo. Presunción de inexistencia de operaciones 69-B del Código Fiscal de la Federación / constitucionalidad de leyes",
+      "vigencia_del_criterio": "AISLADA",
+      "efectos_desde": null,
+      "pasaje": "emuestra que es infundada la violación formal alegada, pues la sala responsable sí atendió el décimo concepto de impugnación. 52. Aunado a que la quejosa no controvierte dichas consideraciones por vicios propios. 53. Concepto de violación inoperante Versión 54. En el primer concepto de violación la  […]",
+      "estado": "confirmada",
+      "url": null
+    },
+    "[… 7 más]"
+  ],
+  "citas_que_llegan": {
+    "n": 1000,
+    "alMenos": true
+  },
+  "articulos": [
+    "CFF:69-B",
+    "RCFF:70",
+    "RMF:1.4"
+  ],
+  "peso_por_medio": {
+    "REVOCACION": {
+      "efecto": "ORIENTA",
+      "porque": "la jurisprudencia obliga a los tribunales, no a la autoridad administrativa que resuelve (el SAT o la UIF): ante ella es argumento"
+    },
+    "NULIDAD": {
+      "efecto": "OBLIGA",
+      "porque": "obliga a las Salas del TFJA como tribunal administrativo, con el alcance de su órgano (Ley de Amparo, art. 217)"
+    },
+    "AMPARO": {
+      "efecto": "OBLIGA",
+      "porque": "obliga al tribunal de amparo con el alcance de su órgano (Ley de Amparo, art. 217)"
+    }
+  },
+  "lectura_de_la_ficha": [
+    {
+      "campo": "AUTORIDAD",
+      "valor": "SAT",
+      "tramo": "cuando las autoridades fiscales presuman la inexistencia o simulación de operaciones amparadas en comprobantes fiscales notificarán a cada contribuyente emisor",
+      "estado": "ACEPTADA",
+      "precision": {
+        "medida": false,
+        "banda": "SEGUNDO_VOTO"
+      }
+    },
+    {
+      "campo": "ACTO",
+      "valor": "OPERACIONES_INEXISTENTES",
+      "tramo": "PRESUNCIÓN DE INEXISTENCIA DE OPERACIONES. PLAZO PARA DECIDIR EN DEFINITIVA SOBRE LA SITUACIÓN JURÍDICA DE LOS CONTRIBUYENTES QUE SE UBICAN EN EL SUPUESTO DEL PRIMER PÁRRAFO DEL ARTÍCULO 69-B",
+      "estado": "ACEPTADA",
+      "precision": {
+        "medida": false,
+        "banda": "SEGUNDO_VOTO"
+      }
+    },
+    {
+      "campo": "RAZON",
+      "valor": null,
+      "tramo": "La autoridad dispone de 5 días para su valoración o, en su caso, para solicitar más información al contribuyente, y con base en la información recabada, la autoridad puede desestimar la presunción preliminar de inexistencia de operaciones, o bien, resolver confirmarla en definitiva, caso en el cual  […]",
+      "estado": "ACEPTADA",
+      "precision": {
+        "medida": true,
+        "precision": 0.962,
+        "n": 422,
+        "medidoEl": "2026-10-13",
+        "banda": "SOLO_QWEN",
+        "deLaBanda": false,
+        "de": "evals/magda-jurisprudencia/resultado-juez-produccion.json"
+      }
+    }
+  ],
+  "usos_en_las_salas": [
+    {
+      "uso": "APLICO",
+      "tramo": "esta Suprema Corte de Justicia de la Nación ya se había pronunciado al respecto en los amparos en revisión **********, **********, **********, **********, ********** y el amparo directo en revisión **********, y con las jurisprudencias 2a./J. 132/2015 (10a.), 2a./J. 133/2015 (10a.), 2a./J. 135/2015  […]",
+      "origen": {
+        "clave": "SCJN-SENT:202150",
+        "numero": "109/2020 (SEGUNDA SALA)"
+      }
+    }
+  ],
+  "desde": 0,
+  "hasta": 3486,
+  "largo": 3486,
+  "texto": "PRESUNCIÓN DE INEXISTENCIA DE OPERACIONES. PLAZO PARA DECIDIR EN DEFINITIVA SOBRE LA SITUACIÓN JURÍDICA DE LOS CONTRIBUYENTES QUE SE UBICAN EN EL SUPUESTO DEL PRIMER PÁRRAFO DEL ARTÍCULO 69-B DEL CÓDIGO FISCAL DE LA FEDERACIÓN (SISTEMA NORMATIVO VIGENTE EN 2016 Y 2017). De conformidad con el sistema […]",
+  "atribucion": "Fuente: Biblioteca fiscal de Cumplida, edición abierta · cumplida.com",
+  "aviso_legal": "Información de consulta; no constituye asesoría fiscal ni legal.",
+  "consultado_el": "2026-12-01T17:35:17-06:00",
+  "modo": "texto",
+  "version_de_la_lista_blanca": 1,
+  "lectura": "modelo cotejado"
+}

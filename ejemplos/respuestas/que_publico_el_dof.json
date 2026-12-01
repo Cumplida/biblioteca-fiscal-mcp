@@ -1,0 +1,333 @@
+{
+  "_nota": "Respuesta real de https://mcp.cumplida.com/mcp (1.6.1) del 2026-12-01: el campo structuredContent, con textos y listas recortados ([…]).",
+  "paquete": {
+    "anio": 2027,
+    "desde": "2026-09-01",
+    "hasta": "2026-12-31",
+    "leyes": [
+      "LIF",
+      "LISR",
+      "LIVA",
+      "[… 4 más]"
+    ]
+  },
+  "total_de_publicaciones": 3,
+  "pagina": 1,
+  "paginas": 1,
+  "publicaciones": [
+    {
+      "codigo_dof": "5803757",
+      "titulo": "Decreto por el que se expide la Ley de Ingresos de la Federación para el Ejercicio Fiscal de 2027.",
+      "fecha_dof": "2026-11-13",
+      "tipo": "DECRETO",
+      "url_dof": "https://dof.gob.mx/nota_to_doc.php?codnota=5803757",
+      "url": "https://cumplida.com/cambios-de-ley/2026-11-13/dof-5803757",
+      "rige_desde": "2027-01-01",
+      "con_texto_aprobado": 56,
+      "sin_texto_aprobado_a_la_vista": 0,
+      "mostradas": {
+        "desde": 0,
+        "cuantas": 10,
+        "de": 56
+      },
+      "disposiciones": [
+        {
+          "clave": "LIF:1",
+          "nombre": "artículo 1 de la LIF",
+          "ordenamiento": "LIF",
+          "accion": "ALTA",
+          "en_palabras": "texto nuevo",
+          "rige_desde": "2027-01-01",
+          "entrada_en_vigor": "2027-01-01",
+          "diferida": false,
+          "aun_no_rige": true,
+          "version_id": "cmwg2x5io00t55wo9r0xnmq8v",
+          "url": "https://cumplida.com/biblioteca/ley/lif/1?fecha=2027-01-01",
+          "llamadas": [
+            {
+              "herramienta": "leer_disposicion",
+              "argumentos": {
+                "version_id": "cmwg2x5io00t55wo9r0xnmq8v"
+              }
+            },
+            {
+              "herramienta": "que_cambio_en_la_norma",
+              "argumentos": {
+                "referencia": "LIF 1",
+                "fecha": "2027-01-01"
+              }
+            }
+          ]
+        },
+        {
+          "clave": "LIF:2",
+          "nombre": "artículo 2 de la LIF",
+          "ordenamiento": "LIF",
+          "accion": "ALTA",
+          "en_palabras": "texto nuevo",
+          "rige_desde": "2027-01-01",
+          "entrada_en_vigor": "2027-01-01",
+          "diferida": false,
+          "aun_no_rige": true,
+          "version_id": "cmwg2x5k300t75wo9uk2v7ubp",
+          "url": "https://cumplida.com/biblioteca/ley/lif/2?fecha=2027-01-01",
+          "llamadas": [
+            {
+              "herramienta": "leer_disposicion",
+              "argumentos": {
+                "version_id": "cmwg2x5k300t75wo9uk2v7ubp"
+              }
+            },
+            {
+              "herramienta": "que_cambio_en_la_norma",
+              "argumentos": {
+                "referencia": "LIF 2",
+                "fecha": "2027-01-01"
+              }
+            }
+          ]
+        },
+        {
+          "clave": "LIF:4",
+          "nombre": "artículo 4 de la LIF",
+          "ordenamiento": "LIF",
+          "accion": "ALTA",
+          "en_palabras": "texto nuevo",
+          "rige_desde": "2027-01-01",
+          "entrada_en_vigor": "2027-01-01",
+          "diferida": false,
+          "aun_no_rige": true,
+          "version_id": "cmwg2x5lp00tc5wo9u4o0c0me",
+          "url": "https://cumplida.com/biblioteca/ley/lif/4?fecha=2027-01-01",
+          "llamadas": [
+            {
+              "herramienta": "leer_disposicion",
+              "argumentos": {
+                "version_id": "cmwg2x5lp00tc5wo9u4o0c0me"
+              }
+            },
+            {
+              "herramienta": "que_cambio_en_la_norma",
+              "argumentos": {
+                "referencia": "LIF 4",
+                "fecha": "2027-01-01"
+              }
+            }
+          ]
+        },
+        "[… 7 más]"
+      ]
+    },
+    {
+      "codigo_dof": "5803758",
+      "titulo": "Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Impuesto sobre la Renta y se expiden disposiciones de vigencia transitoria.",
+      "fecha_dof": "2026-11-13",
+      "tipo": "DECRETO",
+      "url_dof": "https://dof.gob.mx/nota_to_doc.php?codnota=5803758",
+      "url": "https://cumplida.com/cambios-de-ley/2026-11-13/dof-5803758",
+      "rige_desde": "2027-01-01",
+      "con_texto_aprobado": 31,
+      "sin_texto_aprobado_a_la_vista": 0,
+      "mostradas": {
+        "desde": 0,
+        "cuantas": 10,
+        "de": 31
+      },
+      "disposiciones": [
+        {
+          "clave": "LISR:22",
+          "nombre": "artículo 22 de la LISR",
+          "ordenamiento": "LISR",
+          "accion": "REFORMA",
+          "en_palabras": "reforma",
+          "rige_desde": "2027-01-01",
+          "entrada_en_vigor": "2027-01-01",
+          "diferida": false,
+          "aun_no_rige": true,
+          "version_id": "cmwf3sjmk022h01rsh6kzy3a0",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/22?fecha=2027-01-01",
+          "llamadas": [
+            {
+              "herramienta": "leer_disposicion",
+              "argumentos": {
+                "version_id": "cmwf3sjmk022h01rsh6kzy3a0"
+              }
+            },
+            {
+              "herramienta": "que_cambio_en_la_norma",
+              "argumentos": {
+                "referencia": "LISR 22",
+                "fecha": "2027-01-01"
+              }
+            }
+          ]
+        },
+        {
+          "clave": "LISR:28",
+          "nombre": "artículo 28 de la LISR",
+          "ordenamiento": "LISR",
+          "accion": "REFORMA",
+          "en_palabras": "reforma",
+          "rige_desde": "2027-01-01",
+          "entrada_en_vigor": "2027-01-01",
+          "diferida": false,
+          "aun_no_rige": true,
+          "version_id": "cmwf3sjpm022r01rsogh6ydj9",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/28?fecha=2027-01-01",
+          "llamadas": [
+            {
+              "herramienta": "leer_disposicion",
+              "argumentos": {
+                "version_id": "cmwf3sjpm022r01rsogh6ydj9"
+              }
+            },
+            {
+              "herramienta": "que_cambio_en_la_norma",
+              "argumentos": {
+                "referencia": "LISR 28",
+                "fecha": "2027-01-01"
+              }
+            }
+          ]
+        },
+        {
+          "clave": "LISR:36",
+          "nombre": "artículo 36 de la LISR",
+          "ordenamiento": "LISR",
+          "accion": "REFORMA",
+          "en_palabras": "reforma",
+          "rige_desde": "2027-01-01",
+          "entrada_en_vigor": "2027-01-01",
+          "diferida": false,
+          "aun_no_rige": true,
+          "version_id": "cmwf3sjq1022t01rsnrcoiu49",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/36?fecha=2027-01-01",
+          "llamadas": [
+            {
+              "herramienta": "leer_disposicion",
+              "argumentos": {
+                "version_id": "cmwf3sjq1022t01rsnrcoiu49"
+              }
+            },
+            {
+              "herramienta": "que_cambio_en_la_norma",
+              "argumentos": {
+                "referencia": "LISR 36",
+                "fecha": "2027-01-01"
+              }
+            }
+          ]
+        },
+        "[… 7 más]"
+      ]
+    },
+    {
+      "codigo_dof": "5803759",
+      "titulo": "Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal de Derechos.",
+      "fecha_dof": "2026-11-13",
+      "tipo": "DECRETO",
+      "url_dof": "https://dof.gob.mx/nota_to_doc.php?codnota=5803759",
+      "url": "https://cumplida.com/cambios-de-ley/2026-11-13/dof-5803759",
+      "rige_desde": "2027-01-01",
+      "con_texto_aprobado": 28,
+      "sin_texto_aprobado_a_la_vista": 0,
+      "mostradas": {
+        "desde": 0,
+        "cuantas": 10,
+        "de": 28
+      },
+      "disposiciones": [
+        {
+          "clave": "LFD:8",
+          "nombre": "artículo 8 de la LFD",
+          "ordenamiento": "LFD",
+          "accion": "REFORMA",
+          "en_palabras": "reforma",
+          "rige_desde": "2027-01-01",
+          "entrada_en_vigor": "2027-01-01",
+          "diferida": false,
+          "aun_no_rige": true,
+          "version_id": "cmwf3soyi027c01rs48dni8gg",
+          "url": "https://cumplida.com/biblioteca/ley/lfd/8?fecha=2027-01-01",
+          "llamadas": [
+            {
+              "herramienta": "leer_disposicion",
+              "argumentos": {
+                "version_id": "cmwf3soyi027c01rs48dni8gg"
+              }
+            },
+            {
+              "herramienta": "que_cambio_en_la_norma",
+              "argumentos": {
+                "referencia": "LFD 8",
+                "fecha": "2027-01-01"
+              }
+            }
+          ]
+        },
+        {
+          "clave": "LFD:18-A",
+          "nombre": "artículo 18-A de la LFD",
+          "ordenamiento": "LFD",
+          "accion": "REFORMA",
+          "en_palabras": "reforma",
+          "rige_desde": "2027-01-01",
+          "entrada_en_vigor": "2027-01-01",
+          "diferida": false,
+          "aun_no_rige": true,
+          "version_id": "cmwf3soz3027e01rskpau0w6o",
+          "url": "https://cumplida.com/biblioteca/ley/lfd/18-A?fecha=2027-01-01",
+          "llamadas": [
+            {
+              "herramienta": "leer_disposicion",
+              "argumentos": {
+                "version_id": "cmwf3soz3027e01rskpau0w6o"
+              }
+            },
+            {
+              "herramienta": "que_cambio_en_la_norma",
+              "argumentos": {
+                "referencia": "LFD 18-A",
+                "fecha": "2027-01-01"
+              }
+            }
+          ]
+        },
+        {
+          "clave": "LFD:22",
+          "nombre": "artículo 22 de la LFD",
+          "ordenamiento": "LFD",
+          "accion": "REFORMA",
+          "en_palabras": "reforma",
+          "rige_desde": "2027-01-01",
+          "entrada_en_vigor": "2027-01-01",
+          "diferida": false,
+          "aun_no_rige": true,
+          "version_id": "cmwf3sozq027i01rsj061n305",
+          "url": "https://cumplida.com/biblioteca/ley/lfd/22?fecha=2027-01-01",
+          "llamadas": [
+            {
+              "herramienta": "leer_disposicion",
+              "argumentos": {
+                "version_id": "cmwf3sozq027i01rsj061n305"
+              }
+            },
+            {
+              "herramienta": "que_cambio_en_la_norma",
+              "argumentos": {
+                "referencia": "LFD 22",
+                "fecha": "2027-01-01"
+              }
+            }
+          ]
+        },
+        "[… 7 más]"
+      ]
+    }
+  ],
+  "atribucion": "Fuente: Biblioteca fiscal de Cumplida, edición abierta · cumplida.com",
+  "aviso_legal": "Información de consulta; no constituye asesoría fiscal ni legal.",
+  "consultado_el": "2026-12-01T17:35:08-06:00",
+  "modo": "texto",
+  "version_de_la_lista_blanca": 1
+}

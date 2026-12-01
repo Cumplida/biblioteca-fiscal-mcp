@@ -16,7 +16,7 @@ authors:
 version: 1.6.1
 url: "https://mcp.cumplida.com/mcp"
 repository-code: "https://github.com/Cumplida/biblioteca-fiscal-mcp"
-license: CC-BY-4.0
+license: MIT
 keywords:
   - ley fiscal
   - México

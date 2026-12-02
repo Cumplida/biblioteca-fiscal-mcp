@@ -1,0 +1,837 @@
+{
+  "version": 1,
+  "corte": "2026-12-01T23:58Z",
+  "ley": {
+    "grupos": [
+      {
+        "id": "constitucion",
+        "nombre": "Constitución Política de los Estados Unidos Mexicanos",
+        "descripcion": "Texto vigente y sus reformas.",
+        "ordenamientos": 1,
+        "disposiciones": 136,
+        "versiones": 304,
+        "desde": "1917-05-01",
+        "ultima_publicacion": "2026-10-07",
+        "revisada_el": "2026-11-29",
+        "origen": [
+          {
+            "publica": "Cámara de Diputados (Leyes Federales Vigentes)",
+            "dominio": "www.diputados.gob.mx"
+          },
+          {
+            "publica": "Internet Archive (copias fechadas de compilaciones oficiales anteriores)",
+            "dominio": "web.archive.org"
+          }
+        ],
+        "claves": [
+          "CPEUM"
+        ]
+      },
+      {
+        "id": "leyes-fiscales",
+        "nombre": "Leyes fiscales federales",
+        "descripcion": "CFF, LISR (y la abrogada en 2013), LIVA, LIEPS, LFD, LIF, LFISAN, Ley de Coordinación Fiscal, Ley de Ingresos sobre Hidrocarburos, Ley del SAT, Ley Federal de los Derechos del Contribuyente y Ley de la UMA.",
+        "ordenamientos": 13,
+        "disposiciones": 2534,
+        "versiones": 3544,
+        "desde": "1980-01-01",
+        "ultima_publicacion": "2026-11-13",
+        "revisada_el": "2026-11-29",
+        "origen": [
+          {
+            "publica": "Cámara de Diputados (Leyes Federales Vigentes)",
+            "dominio": "www.diputados.gob.mx"
+          },
+          {
+            "publica": "Diario Oficial de la Federación",
+            "dominio": "dof.gob.mx"
+          },
+          {
+            "publica": "Internet Archive (copias fechadas de compilaciones oficiales anteriores)",
+            "dominio": "web.archive.org"
+          }
+        ],
+        "claves": [
+          "CFF",
+          "LCF",
+          "LDVUMA",
+          "LFD",
+          "LFDC",
+          "LFISAN",
+          "LIEPS",
+          "LIF",
+          "LISH",
+          "LISR",
+          "LISR-ABROGADA-2013",
+          "LIVA",
+          "LSAT"
+        ]
+      },
+      {
+        "id": "reglamentos-fiscales",
+        "nombre": "Reglamentos fiscales federales",
+        "descripcion": "Reglamentos del CFF, de la LISR, de la LIVA y de la LIEPS, y del SAT.",
+        "ordenamientos": 6,
+        "disposiciones": 638,
+        "versiones": 740,
+        "desde": "2006-12-05",
+        "ultima_publicacion": "2021-12-21",
+        "revisada_el": "2026-11-29",
+        "origen": [
+          {
+            "publica": "Cámara de Diputados (Leyes Federales Vigentes)",
+            "dominio": "www.diputados.gob.mx"
+          },
+          {
+            "publica": "Diario Oficial de la Federación",
+            "dominio": "dof.gob.mx"
+          }
+        ],
+        "claves": [
+          "RCFF",
+          "RISAT",
+          "RISAT-2007",
+          "RLIEPS",
+          "RLISR",
+          "RLIVA"
+        ]
+      },
+      {
+        "id": "rmf",
+        "nombre": "Resolución Miscelánea Fiscal, sus anexos y la Resolución de Facilidades Administrativas",
+        "descripcion": "Reglas de la RMF de cada ejercicio y sus modificaciones, anexos (entre ellos 1-A, 2, 5, 8, 20 y 24) y la RFA.",
+        "ordenamientos": 10,
+        "disposiciones": 4416,
+        "versiones": 18425,
+        "desde": "2016-01-01",
+        "ultima_publicacion": "2026-10-30",
+        "revisada_el": "2026-11-29",
+        "origen": [
+          {
+            "publica": "Diario Oficial de la Federación",
+            "dominio": "dof.gob.mx"
+          },
+          {
+            "publica": "Servicio de Administración Tributaria",
+            "dominio": "omawww.sat.gob.mx"
+          },
+          {
+            "publica": "Servicio de Administración Tributaria",
+            "dominio": "www.sat.gob.mx"
+          }
+        ],
+        "claves": [
+          "RFA",
+          "RMF",
+          "RMF-A1A",
+          "RMF-A2",
+          "RMF-A20",
+          "RMF-A20-CAT",
+          "RMF-A20-GUIA",
+          "RMF-A24",
+          "RMF-A5",
+          "RMF-A8"
+        ]
+      },
+      {
+        "id": "criterios-sat",
+        "nombre": "Criterios del SAT",
+        "descripcion": "Criterios normativos (Anexo 7 de la RMF) y criterios no vinculativos (Anexo 3 de la RMF).",
+        "ordenamientos": 2,
+        "disposiciones": 305,
+        "versiones": 690,
+        "desde": "2024-01-06",
+        "ultima_publicacion": "2026-07-17",
+        "revisada_el": "2026-11-29",
+        "origen": [
+          {
+            "publica": "Diario Oficial de la Federación",
+            "dominio": "dof.gob.mx"
+          },
+          {
+            "publica": "Servicio de Administración Tributaria",
+            "dominio": "www.sat.gob.mx"
+          }
+        ],
+        "claves": [
+          "RMF-A3",
+          "RMF-A7"
+        ]
+      },
+      {
+        "id": "comercio-exterior",
+        "nombre": "Comercio exterior y aduanas",
+        "descripcion": "Ley Aduanera y su reglamento, Ley de Comercio Exterior y su reglamento, LIGIE, Reglas Generales de Comercio Exterior (RGCE) y sus anexos, Reglamentaciones Uniformes del T-MEC y decretos IMMEX, PROSEC y de la franja fronteriza.",
+        "ordenamientos": 14,
+        "disposiciones": 2437,
+        "versiones": 4107,
+        "desde": "1993-07-28",
+        "ultima_publicacion": "2026-10-28",
+        "revisada_el": "2026-11-29",
+        "origen": [
+          {
+            "publica": "Cámara de Diputados (Leyes Federales Vigentes)",
+            "dominio": "www.diputados.gob.mx"
+          },
+          {
+            "publica": "Diario Oficial de la Federación",
+            "dominio": "dof.gob.mx"
+          },
+          {
+            "publica": "Internet Archive (copias fechadas de compilaciones oficiales anteriores)",
+            "dominio": "web.archive.org"
+          }
+        ],
+        "claves": [
+          "CC-SE",
+          "DEC-IGI-FRONTERA",
+          "DEC-IMMEX",
+          "DEC-PROSEC",
+          "LA",
+          "LCE",
+          "LIGIE",
+          "RGCE",
+          "RGCE-A22",
+          "RGCE-A24",
+          "RGCE-A30",
+          "RLA",
+          "RLCE",
+          "RU-TMEC"
+        ]
+      },
+      {
+        "id": "seguridad-social",
+        "nombre": "Seguridad social",
+        "descripcion": "Ley del Seguro Social (vigente y la de 1973), Ley del INFONAVIT, Ley de los Sistemas de Ahorro para el Retiro, sus reglamentos y las reglas y lineamientos del IMSS y del INFONAVIT.",
+        "ordenamientos": 15,
+        "disposiciones": 1390,
+        "versiones": 1662,
+        "desde": "1972-04-24",
+        "ultima_publicacion": "2026-01-15",
+        "revisada_el": "2026-11-29",
+        "origen": [
+          {
+            "publica": "Cámara de Diputados (Leyes Federales Vigentes)",
+            "dominio": "www.diputados.gob.mx"
+          },
+          {
+            "publica": "Diario Oficial de la Federación",
+            "dominio": "dof.gob.mx"
+          },
+          {
+            "publica": "Internet Archive (copias fechadas de compilaciones oficiales anteriores)",
+            "dominio": "web.archive.org"
+          }
+        ],
+        "claves": [
+          "CRITERIOS-IMSS",
+          "DEC-FONDO-PENSIONES-BIENESTAR",
+          "LINEAMIENTOS-BUZON-IMSS",
+          "LINFONAVIT",
+          "LSAR",
+          "LSS",
+          "LSS-ABROGADA-1997",
+          "RACERF",
+          "REGLAS-CSF-INFONAVIT",
+          "REGLAS-OPINION-IMSS",
+          "RINFONAVIT-APORTACIONES",
+          "RINFONAVIT-INCONFORMIDADES",
+          "RINFONAVIT-MULTAS",
+          "RINFONAVIT-OFA",
+          "RRI"
+        ]
+      },
+      {
+        "id": "antilavado",
+        "nombre": "Prevención de lavado de dinero (antilavado)",
+        "descripcion": "LFPIORPI, su reglamento y sus reglas de carácter general.",
+        "ordenamientos": 3,
+        "disposiciones": 274,
+        "versiones": 460,
+        "desde": "2013-07-17",
+        "ultima_publicacion": "2026-08-07",
+        "revisada_el": "2026-11-29",
+        "origen": [
+          {
+            "publica": "Cámara de Diputados (Leyes Federales Vigentes)",
+            "dominio": "www.diputados.gob.mx"
+          },
+          {
+            "publica": "Diario Oficial de la Federación",
+            "dominio": "dof.gob.mx"
+          },
+          {
+            "publica": "Internet Archive (copias fechadas de compilaciones oficiales anteriores)",
+            "dominio": "web.archive.org"
+          }
+        ],
+        "claves": [
+          "LFPIORPI",
+          "RCG-LFPIORPI",
+          "RLFPIORPI"
+        ]
+      },
+      {
+        "id": "decretos",
+        "nombre": "Estímulos, decretos y valores de referencia",
+        "descripcion": "Decretos de estímulos y beneficios fiscales (franjas fronterizas norte y sur, subsidio para el empleo, beneficios de 2013, desindexación), el acuerdo de esquemas reportables y los valores de la UMA y del salario mínimo.",
+        "ordenamientos": 8,
+        "disposiciones": 79,
+        "versiones": 100,
+        "desde": "2014-01-01",
+        "ultima_publicacion": "2026-01-09",
+        "revisada_el": "2026-11-29",
+        "origen": [
+          {
+            "publica": "Diario Oficial de la Federación",
+            "dominio": "dof.gob.mx"
+          }
+        ],
+        "claves": [
+          "ACUERDO-ESQUEMAS-2021",
+          "DEC-BENEFICIOS-2013",
+          "DEC-DESINDEXACION-2016",
+          "DEC-FRONTERA-NORTE-2018",
+          "DEC-FRONTERA-SUR-2020",
+          "DEC-SUBSIDIO-EMPLEO",
+          "SM-CONASAMI",
+          "UMA-INEGI"
+        ]
+      },
+      {
+        "id": "defensa",
+        "nombre": "Defensa y procedimiento",
+        "descripcion": "Ley Federal de Procedimiento Contencioso Administrativo, leyes orgánicas del TFJA, lineamientos de PRODECON, Ley Federal de Procedimiento Administrativo, Ley de Amparo (vigente y la de 1936), códigos de procedimientos civiles, Código Nacional de Procedimientos Penales y Código Penal Federal.",
+        "ordenamientos": 12,
+        "disposiciones": 3993,
+        "versiones": 4573,
+        "desde": "1931-09-17",
+        "ultima_publicacion": "2026-11-13",
+        "revisada_el": "2026-11-29",
+        "origen": [
+          {
+            "publica": "Cámara de Diputados (Leyes Federales Vigentes)",
+            "dominio": "www.diputados.gob.mx"
+          },
+          {
+            "publica": "Diario Oficial de la Federación",
+            "dominio": "dof.gob.mx"
+          },
+          {
+            "publica": "Internet Archive (copias fechadas de compilaciones oficiales anteriores)",
+            "dominio": "web.archive.org"
+          }
+        ],
+        "claves": [
+          "CFPC",
+          "CNPCF",
+          "CNPP",
+          "CPF",
+          "LAMP",
+          "LAMP-1936",
+          "LFPA",
+          "LFPCA",
+          "LOTFJA",
+          "LOTFJFA",
+          "LPRODECON",
+          "LPRODECON-2024"
+        ]
+      },
+      {
+        "id": "tratados-fiscales",
+        "nombre": "Tratados para evitar la doble tributación e intercambio de información",
+        "descripcion": "Convenios y acuerdos de México para evitar la doble imposición (uno por país; el de Estados Unidos también en su texto en inglés), la Convención Multilateral (BEPS) y el acuerdo de intercambio de información con Estados Unidos.",
+        "ordenamientos": 63,
+        "disposiciones": 2217,
+        "versiones": 2277,
+        "desde": "1990-01-23",
+        "ultima_publicacion": "2023-08-04",
+        "revisada_el": "2026-11-29",
+        "origen": [
+          {
+            "publica": "Departamento del Tesoro de Estados Unidos",
+            "dominio": "home.treasury.gov"
+          },
+          {
+            "publica": "Diario Oficial de la Federación",
+            "dominio": "dof.gob.mx"
+          },
+          {
+            "publica": "Internal Revenue Service (Estados Unidos)",
+            "dominio": "www.irs.gov"
+          }
+        ],
+        "claves": [
+          "CML-BEPS",
+          "INTERCAMBIO-USA",
+          "TRATADO-ARE",
+          "TRATADO-ARG",
+          "TRATADO-AUS",
+          "TRATADO-AUT",
+          "TRATADO-BEL",
+          "TRATADO-BHR",
+          "TRATADO-BRA",
+          "TRATADO-BRB",
+          "TRATADO-CAN",
+          "TRATADO-CHE",
+          "TRATADO-CHL",
+          "TRATADO-CHN",
+          "TRATADO-COL",
+          "TRATADO-CRI",
+          "TRATADO-CZE",
+          "TRATADO-DEU",
+          "TRATADO-DNK",
+          "TRATADO-ECU",
+          "TRATADO-ESP",
+          "TRATADO-EST",
+          "TRATADO-FIN",
+          "TRATADO-FRA",
+          "TRATADO-GBR",
+          "TRATADO-GRC",
+          "TRATADO-HKG",
+          "TRATADO-HUN",
+          "TRATADO-IDN",
+          "TRATADO-IND",
+          "TRATADO-IRL",
+          "TRATADO-ISL",
+          "TRATADO-ISR",
+          "TRATADO-ITA",
+          "TRATADO-JAM",
+          "TRATADO-JPN",
+          "TRATADO-KOR",
+          "TRATADO-KWT",
+          "TRATADO-LTU",
+          "TRATADO-LUX",
+          "TRATADO-LVA",
+          "TRATADO-MLT",
+          "TRATADO-NLD",
+          "TRATADO-NOR",
+          "TRATADO-NZL",
+          "TRATADO-PAN",
+          "TRATADO-PER",
+          "TRATADO-PHL",
+          "TRATADO-POL",
+          "TRATADO-PRT",
+          "TRATADO-QAT",
+          "TRATADO-ROU",
+          "TRATADO-RUS",
+          "TRATADO-SAU",
+          "TRATADO-SGP",
+          "TRATADO-SVK",
+          "TRATADO-SWE",
+          "TRATADO-TUR",
+          "TRATADO-UKR",
+          "TRATADO-URY",
+          "TRATADO-USA",
+          "TRATADO-USA-EN",
+          "TRATADO-ZAF"
+        ]
+      },
+      {
+        "id": "tratados-comerciales",
+        "nombre": "Tratados comerciales",
+        "descripcion": "T-MEC, CPTPP, el tratado con la Unión Europea y el acuerdo con Japón.",
+        "ordenamientos": 4,
+        "disposiciones": 535,
+        "versiones": 559,
+        "desde": "2000-07-01",
+        "ultima_publicacion": "2020-06-29",
+        "revisada_el": "2026-11-29",
+        "origen": [
+          {
+            "publica": "Diario Oficial de la Federación",
+            "dominio": "dof.gob.mx"
+          }
+        ],
+        "claves": [
+          "AAE-JPN",
+          "CPTPP",
+          "TLCUEM",
+          "TMEC"
+        ]
+      },
+      {
+        "id": "estados",
+        "nombre": "Leyes fiscales de los estados",
+        "descripcion": "Código fiscal (o financiero) y ley de hacienda de las entidades federativas, cada artículo con la vigencia leída del último decreto.",
+        "ordenamientos": 56,
+        "disposiciones": 13135,
+        "versiones": 13138,
+        "desde": "2020-06-01",
+        "ultima_publicacion": "2026-11-20",
+        "revisada_el": "2026-11-30",
+        "origen": [
+          {
+            "publica": "Congreso del Estado de Durango",
+            "dominio": "congresodurango.gob.mx"
+          },
+          {
+            "publica": "Congreso del Estado de Nuevo León",
+            "dominio": "www.hcnl.gob.mx"
+          },
+          {
+            "publica": "Consejería Jurídica y de Servicios Legales de la Ciudad de México",
+            "dominio": "data.consejeria.cdmx.gob.mx"
+          },
+          {
+            "publica": "Suprema Corte de Justicia de la Nación (compilación de legislación)",
+            "dominio": "legislacion.scjn.gob.mx"
+          }
+        ],
+        "claves": [
+          "CF-AGS",
+          "CF-BC",
+          "CF-BCS",
+          "CF-CAMP",
+          "CF-CDMX",
+          "CF-CHIH",
+          "CF-CHIS",
+          "CF-COAH",
+          "CF-COL",
+          "CF-DGO",
+          "CF-GRO",
+          "CF-GTO",
+          "CF-HGO",
+          "CF-MICH",
+          "CF-MOR",
+          "CF-NAY",
+          "CF-NL",
+          "CF-OAX",
+          "CF-PUE",
+          "CF-QRO",
+          "CF-QROO",
+          "CF-SIN",
+          "CF-SLP",
+          "CF-SON",
+          "CF-TAB",
+          "CF-TAMPS",
+          "CF-YUC",
+          "CF-ZAC",
+          "CFEM",
+          "CFIN-TLAX",
+          "LH-AGS",
+          "LH-BC",
+          "LH-BCS",
+          "LH-CAMP",
+          "LH-CHIH",
+          "LH-COAH",
+          "LH-COL",
+          "LH-DGO",
+          "LH-GRO",
+          "LH-GTO",
+          "LH-HGO",
+          "LH-JAL",
+          "LH-MICH",
+          "LH-MOR",
+          "LH-NAY",
+          "LH-NL",
+          "LH-OAX",
+          "LH-PUE",
+          "LH-QRO",
+          "LH-QROO",
+          "LH-SIN",
+          "LH-SLP",
+          "LH-TAB",
+          "LH-TAMPS",
+          "LH-YUC",
+          "LH-ZAC"
+        ],
+        "entidades": 31
+      },
+      {
+        "id": "estados-unidos",
+        "nombre": "Normas fiscales de Estados Unidos",
+        "descripcion": "Internal Revenue Code y reglamentos del Code of Federal Regulations (títulos 26 y 31), para operaciones con ese país.",
+        "ordenamientos": 3,
+        "disposiciones": 80,
+        "versiones": 148,
+        "desde": "1966-11-13",
+        "ultima_publicacion": "2026-10-23",
+        "revisada_el": "2026-11-29",
+        "origen": [
+          {
+            "publica": "Cámara de Representantes de Estados Unidos (U.S. Code)",
+            "dominio": "uscode.house.gov"
+          },
+          {
+            "publica": "Electronic Code of Federal Regulations (Estados Unidos)",
+            "dominio": "www.ecfr.gov"
+          },
+          {
+            "publica": "Government Publishing Office de Estados Unidos (govinfo)",
+            "dominio": "www.govinfo.gov"
+          }
+        ],
+        "claves": [
+          "26CFR",
+          "31CFR",
+          "IRC"
+        ]
+      },
+      {
+        "id": "otras",
+        "nombre": "Legislación mercantil, financiera, laboral, civil y otras leyes federales",
+        "descripcion": "Código Civil Federal, Código de Comercio, LGSM, LGTOC, Ley Federal del Trabajo, leyes del sistema financiero y sus disposiciones de carácter general, y otras leyes federales que la ley fiscal remite.",
+        "ordenamientos": 21,
+        "disposiciones": 11121,
+        "versiones": 13402,
+        "desde": "1890-01-01",
+        "ultima_publicacion": "2026-07-10",
+        "revisada_el": "2026-11-29",
+        "origen": [
+          {
+            "publica": "Cámara de Diputados (Leyes Federales Vigentes)",
+            "dominio": "www.diputados.gob.mx"
+          },
+          {
+            "publica": "Diario Oficial de la Federación",
+            "dominio": "dof.gob.mx"
+          },
+          {
+            "publica": "Internet Archive (copias fechadas de compilaciones oficiales anteriores)",
+            "dominio": "web.archive.org"
+          }
+        ],
+        "claves": [
+          "CCF",
+          "CCOM",
+          "DCG-115-LIC",
+          "DCG-LACP",
+          "DCG-LGOAAC",
+          "DCG-LRASCAP",
+          "LACP",
+          "LCM",
+          "LFI",
+          "LFPC",
+          "LFT",
+          "LGOAAC",
+          "LGSC",
+          "LGSM",
+          "LGTOC",
+          "LIC",
+          "LISF",
+          "LMV",
+          "LOAPF",
+          "LOPDC",
+          "LRASCAP"
+        ]
+      }
+    ],
+    "totales": {
+      "ordenamientos": 231,
+      "disposiciones": 43290,
+      "versiones": 64129
+    },
+    "dof": {
+      "publicaciones": 454,
+      "desde": "1973-03-12",
+      "hasta": "2026-11-13",
+      "ultima_revision": "2026-12-01"
+    },
+    "sin_texto_aprobado": [
+      {
+        "clave": "ANUAL-PM-GUIA",
+        "titulo": "Guía de llenado de la declaración anual de personas morales del régimen general (SAT)"
+      },
+      {
+        "clave": "CFIN-VER",
+        "titulo": "Código Financiero para el Estado de Veracruz de Ignacio de la Llave"
+      },
+      {
+        "clave": "CF-JAL",
+        "titulo": "Código Fiscal del Estado de Jalisco"
+      },
+      {
+        "clave": "LH-SON",
+        "titulo": "Ley de Hacienda del Estado de Sonora"
+      }
+    ]
+  },
+  "jurisprudencia": {
+    "fuentes": [
+      {
+        "id": "sjf",
+        "nombre": "Semanario Judicial de la Federación: tesis y jurisprudencias",
+        "documentos": 312274,
+        "por_tipo": [
+          {
+            "tipo": "tesis aisladas",
+            "documentos": 261568
+          },
+          {
+            "tipo": "jurisprudencias",
+            "documentos": 50706
+          }
+        ],
+        "por_instancia": [
+          {
+            "instancia": "Suprema Corte de Justicia de la Nación",
+            "documentos": 206083
+          },
+          {
+            "instancia": "Tribunales Colegiados de Circuito",
+            "documentos": 102397
+          },
+          {
+            "instancia": "Plenos de Circuito",
+            "documentos": 1703
+          },
+          {
+            "instancia": "Plenos Regionales",
+            "documentos": 1072
+          },
+          {
+            "instancia": "Sala Superior",
+            "documentos": 1017
+          },
+          {
+            "instancia": "Sala Regional Monterrey",
+            "documentos": 2
+          }
+        ],
+        "desde": "1911-01-01",
+        "hasta": "2026-11-27",
+        "actualizada_el": "2026-11-27",
+        "revisada_el": "2026-12-01",
+        "origen": {
+          "publica": "Suprema Corte de Justicia de la Nación (Repositorio del Bicentenario)",
+          "url": "https://bicentenario.scjn.gob.mx/repositorio-scjn/sjf"
+        }
+      },
+      {
+        "id": "scjn-sentencias",
+        "nombre": "Sentencias de la Suprema Corte de Justicia de la Nación",
+        "documentos": 106716,
+        "por_tipo": [
+          {
+            "tipo": "sentencias",
+            "documentos": 106716
+          }
+        ],
+        "desde": "1989-06-05",
+        "hasta": "2026-11-19",
+        "actualizada_el": "2026-12-01",
+        "revisada_el": "2026-12-01",
+        "origen": {
+          "publica": "Suprema Corte de Justicia de la Nación (Sistema de Informática Jurídica)",
+          "url": "https://bicentenario.scjn.gob.mx/repositorio-scjn/sij"
+        }
+      },
+      {
+        "id": "pjf-versiones-publicas",
+        "nombre": "Sentencias de Tribunales Colegiados y Juzgados de Distrito (versiones públicas)",
+        "documentos": 648325,
+        "por_tipo": [
+          {
+            "tipo": "sentencias",
+            "documentos": 648325
+          }
+        ],
+        "por_instancia": [
+          {
+            "instancia": "Tribunal Colegiado de Circuito",
+            "documentos": 444011
+          },
+          {
+            "instancia": "Juzgado de Distrito",
+            "documentos": 204266
+          },
+          {
+            "instancia": "Tribunal Unitario de Circuito",
+            "documentos": 48
+          }
+        ],
+        "desde": "2018-01-01",
+        "hasta": "2026-11-30",
+        "actualizada_el": "2026-12-01",
+        "revisada_el": "2026-12-01",
+        "origen": {
+          "publica": "Consejo de la Judicatura Federal (buscador SISE)",
+          "url": "https://ejusticia.cjf.gob.mx/BuscadorSISE/"
+        }
+      },
+      {
+        "id": "tfja-sctj",
+        "nombre": "TFJA: jurisprudencias, precedentes y criterios aislados",
+        "documentos": 48334,
+        "por_tipo": [
+          {
+            "tipo": "criterios aislados",
+            "documentos": 35731
+          },
+          {
+            "tipo": "precedentes",
+            "documentos": 10050
+          },
+          {
+            "tipo": "jurisprudencias",
+            "documentos": 2553
+          }
+        ],
+        "desde": "1937-01-01",
+        "hasta": "2026-10-26",
+        "actualizada_el": "2026-11-23",
+        "revisada_el": "2026-12-01",
+        "origen": {
+          "publica": "Tribunal Federal de Justicia Administrativa (Sistema de Consulta de Tesis y Jurisprudencias)",
+          "url": "https://www.tfja.gob.mx/cesmdfa/sctj/"
+        }
+      },
+      {
+        "id": "tfja-sentencias",
+        "nombre": "TFJA: sentencias (versiones públicas)",
+        "documentos": 867897,
+        "por_tipo": [
+          {
+            "tipo": "sentencias",
+            "documentos": 867897
+          }
+        ],
+        "desde": "2000-01-03",
+        "hasta": "2026-11-25",
+        "actualizada_el": "2026-12-01",
+        "revisada_el": "2026-11-28",
+        "origen": {
+          "publica": "Tribunal Federal de Justicia Administrativa (archivo público de sentencias)",
+          "url": "https://storage.googleapis.com/sentencias-publicas"
+        }
+      },
+      {
+        "id": "prodecon",
+        "nombre": "PRODECON: criterios y acuerdos conclusivos",
+        "documentos": 1541,
+        "por_tipo": [
+          {
+            "tipo": "criterios",
+            "documentos": 1448
+          },
+          {
+            "tipo": "acuerdos conclusivos",
+            "documentos": 93
+          }
+        ],
+        "desde": "2011-10-21",
+        "hasta": "2026-06-29",
+        "actualizada_el": "2026-10-28",
+        "revisada_el": "2026-10-28",
+        "origen": {
+          "publica": "Procuraduría de la Defensa del Contribuyente",
+          "url": "https://www.prodecon.gob.mx/buscadorcriterios/"
+        }
+      }
+    ],
+    "totales": {
+      "documentos": 1985087,
+      "criterios": 362149,
+      "sentencias": 1622938
+    }
+  },
+  "alcance": [
+    "Sólo se cuenta lo que la biblioteca abierta puede leer: las versiones de la ley aprobadas y los documentos de jurisprudencia aprobados.",
+    "Leyes fiscales de los estados: 56 ordenamientos de 31 de las 32 entidades federativas.",
+    "Ordenamientos registrados que todavía no tienen texto aprobado y no se cuentan: ANUAL-PM-GUIA, CFIN-VER, CF-JAL, LH-SON.",
+    "Las fechas «desde» y «hasta» son las del documento más antiguo y el más reciente de cada fuente; no significa que la fuente esté completa en todo ese periodo."
+  ],
+  "pagina": "https://cumplida.com/biblioteca/fuentes",
+  "herramienta_mcp": "fuentes_y_cobertura"
+}

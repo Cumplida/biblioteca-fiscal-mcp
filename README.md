@@ -28,6 +28,7 @@ Este repositorio documenta el servicio y trae ejemplos. El código del servidor 
 
 ## Contenido
 
+- [Qué contiene](#qué-contiene)
 - [Conectarlo](#conectarlo)
 - [Herramientas](#herramientas)
 - [Preguntas de ejemplo](#preguntas-de-ejemplo)
@@ -35,6 +36,39 @@ Este repositorio documenta el servicio y trae ejemplos. El código del servidor 
 - [Qué no es](#qué-no-es)
 - [Enlaces](#enlaces)
 - [Summary in English](#summary-in-english)
+
+## Qué contiene
+
+Corte al 1 de diciembre de 2026. La biblioteca reúne 231 ordenamientos con 43,290 disposiciones y 64,129 versiones aprobadas, y 1,985,087 documentos de jurisprudencia: 362,149 tesis, jurisprudencias, precedentes y criterios, y 1,622,938 sentencias. Sólo se cuenta lo aprobado, que es lo que entrega el conector.
+
+| Fuente | Documentos | Desde | Última publicación o incorporación |
+| --- | ---: | --- | --- |
+| Constitución Política de los Estados Unidos Mexicanos | 1 ordenamiento · 304 versiones | 1 de mayo de 1917 | 7 de octubre de 2026 |
+| Leyes fiscales federales | 13 ordenamientos · 3,544 versiones | 1 de enero de 1980 | 13 de noviembre de 2026 |
+| Reglamentos fiscales federales | 6 ordenamientos · 740 versiones | 5 de diciembre de 2006 | 21 de diciembre de 2021 |
+| Resolución Miscelánea Fiscal, sus anexos y la Resolución de Facilidades Administrativas | 10 ordenamientos · 18,425 versiones | 1 de enero de 2016 | 30 de octubre de 2026 |
+| Criterios del SAT | 2 ordenamientos · 690 versiones | 6 de enero de 2024 | 17 de julio de 2026 |
+| Comercio exterior y aduanas | 14 ordenamientos · 4,107 versiones | 28 de julio de 1993 | 28 de octubre de 2026 |
+| Seguridad social | 15 ordenamientos · 1,662 versiones | 24 de abril de 1972 | 15 de enero de 2026 |
+| Prevención de lavado de dinero (antilavado) | 3 ordenamientos · 460 versiones | 17 de julio de 2013 | 7 de agosto de 2026 |
+| Estímulos, decretos y valores de referencia | 8 ordenamientos · 100 versiones | 1 de enero de 2014 | 9 de enero de 2026 |
+| Defensa y procedimiento | 12 ordenamientos · 4,573 versiones | 17 de septiembre de 1931 | 13 de noviembre de 2026 |
+| Tratados para evitar la doble tributación e intercambio de información | 63 ordenamientos · 2,277 versiones | 23 de enero de 1990 | 4 de agosto de 2023 |
+| Tratados comerciales | 4 ordenamientos · 559 versiones | 1 de julio de 2000 | 29 de junio de 2020 |
+| Leyes fiscales de los estados | 56 ordenamientos · 13,138 versiones | 1 de junio de 2020 | 20 de noviembre de 2026 |
+| Normas fiscales de Estados Unidos | 3 ordenamientos · 148 versiones | 13 de noviembre de 1966 | 23 de octubre de 2026 |
+| Legislación mercantil, financiera, laboral, civil y otras leyes federales | 21 ordenamientos · 13,402 versiones | 1 de enero de 1890 | 10 de julio de 2026 |
+| Semanario Judicial de la Federación: tesis y jurisprudencias | 312,274 | 1 de enero de 1911 | 27 de noviembre de 2026 |
+| Sentencias de la Suprema Corte de Justicia de la Nación | 106,716 | 5 de junio de 1989 | 1 de diciembre de 2026 |
+| Sentencias de Tribunales Colegiados y Juzgados de Distrito (versiones públicas) | 648,325 | 1 de enero de 2018 | 1 de diciembre de 2026 |
+| TFJA: jurisprudencias, precedentes y criterios aislados | 48,334 | 1 de enero de 1937 | 23 de noviembre de 2026 |
+| TFJA: sentencias (versiones públicas) | 867,897 | 3 de enero de 2000 | 1 de diciembre de 2026 |
+| PRODECON: criterios y acuerdos conclusivos | 1,541 | 21 de octubre de 2011 | 28 de octubre de 2026 |
+
+El detalle por fuente (disposiciones, tipos de documento, instancias y de dónde se obtiene cada una) está en
+[`FUENTES.md`](FUENTES.md) y en [`fuentes.json`](fuentes.json); al día, en
+[cumplida.com/biblioteca/fuentes](https://cumplida.com/biblioteca/fuentes) y con la herramienta
+`fuentes_y_cobertura` del conector.
 
 ## Conectarlo
 
@@ -121,7 +155,7 @@ un evento SSE (el resultado va en la línea `data:`). Scripts completos, con `cu
 
 ## Herramientas
 
-Nueve herramientas, todas de sólo lectura (`readOnlyHint: true`, `destructiveHint: false`, `idempotentHint: true`).
+Diez herramientas, todas de sólo lectura (`readOnlyHint: true`, `destructiveHint: false`, `idempotentHint: true`).
 Las fechas van en `AAAA-MM-DD` y los periodos en `AAAA-MM`. La búsqueda es por texto y en español, con los términos
 legales mexicanos.
 
@@ -136,9 +170,10 @@ legales mexicanos.
 | `precedentes_de_un_articulo` | Los precedentes que aplican o interpretan un artículo, lo obligatorio primero. | `articulo`*, `tema`, `fraccion`, `fecha_del_hecho`, `limite`, `desde` |
 | `vigencia_de_un_criterio` | Si un criterio sigue vigente, si sirve de apoyo y cuál lo superó. | `referencia`*, `sabido_al` |
 | `verificar_citas` | Coteja cada cita de un texto contra la biblioteca y la marca en verde, ámbar o rojo. | `texto`*, `fecha_del_hecho` |
+| `fuentes_y_cobertura` | Qué fuentes cubre la biblioteca y cuántos documentos tiene cada una, desde qué fecha, su última actualización y la fuente oficial. | ninguno |
 
-Además, dos prompts (`consulta_fiscal` y `verificar_un_texto`) y un recurso, `cumplida://biblioteca/como-empezar`,
-con el orden de las llamadas.
+Además, dos prompts (`consulta_fiscal` y `verificar_un_texto`) y dos recursos: `cumplida://biblioteca/como-empezar`,
+con el orden de las llamadas, y `cumplida://biblioteca/fuentes-y-cobertura`, con el inventario por fuente.
 
 Cada resultado trae `como_citar` (la cita formal), `fuente_oficial` (DOF, Semanario Judicial de la Federación, TFJA o
 PRODECON), su vigencia, `url` (la página en cumplida.com, o `null` si el sitio no la publica), `atribucion`,
@@ -309,6 +344,7 @@ Los declara el propio servidor en sus instrucciones:
 | Para qué | Dirección |
 | --- | --- |
 | La biblioteca en el sitio | https://cumplida.com/biblioteca |
+| Fuentes y cobertura, al día | https://cumplida.com/biblioteca/fuentes |
 | Conectores de Cumplida | https://cumplida.com/conectores |
 | Para agentes de inteligencia artificial | https://cumplida.com/agentes · https://cumplida.com/llms.txt |
 | Términos de la edición abierta | https://cumplida.com/legal/biblioteca-abierta |

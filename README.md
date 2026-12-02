@@ -1,13 +1,36 @@
+<!-- cumplida:cabecera -->
 <p align="center">
-  <img src="assets/icon-512.png" alt="Cumplida" width="96" height="96">
+  <a href="https://cumplida.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset=".github/marca/logo-oscuro.svg">
+      <img src=".github/marca/logo-claro.svg" alt="Cumplida" width="176">
+    </picture>
+  </a>
 </p>
 
 <h1 align="center">Biblioteca fiscal de Cumplida · edición abierta</h1>
 
+<p align="center">Ley fiscal y jurisprudencia de México por MCP, vigentes a una fecha y listas para citar. Sin cuenta, sólo lectura.</p>
+
 <p align="center">
-  Ley fiscal mexicana y jurisprudencia, con la versión que regía en la fecha que usted indique, por MCP.<br>
-  Sólo lectura · sin cuenta ni llave · con límite de uso.
+  <a href="https://github.com/Cumplida/biblioteca-fiscal-mcp/blob/main/LICENSE"><img alt="Licencia" src="https://img.shields.io/badge/licencia-MIT-1a2b4a?style=flat-square&labelColor=67645c"></a>
+  <a href="https://github.com/Cumplida/biblioteca-fiscal-mcp/blob/main/CHANGELOG.md"><img alt="Versión" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FCumplida%2Fbiblioteca-fiscal-mcp%2Fmain%2Fserver.json&query=%24.version&label=versi%C3%B3n&style=flat-square&labelColor=67645c&color=1a2b4a"></a>
+  <a href="https://modelcontextprotocol.io"><img alt="MCP" src="https://img.shields.io/badge/MCP-Streamable%20HTTP-1a2b4a?style=flat-square&labelColor=67645c"></a>
 </p>
+
+<p align="center">
+  <a href="#conectarlo">Conectarlo</a> ·
+  <a href="#herramientas">Herramientas</a> ·
+  <a href="#límites-de-uso">Límites de uso</a> ·
+  <a href="https://cumplida.com/biblioteca">La biblioteca en cumplida.com</a>
+</p>
+<!-- /cumplida:cabecera -->
+
+## Para qué sirve y para quién
+
+Ley fiscal mexicana y jurisprudencia, con la versión que regía en la fecha que usted indique, por MCP. Sólo lectura,
+sin cuenta ni llave, con límite de uso. Para el contador, el fiscalista o el abogado que consulta la ley desde su
+asistente de inteligencia artificial, y para quien construye un agente que debe citar la ley vigente a una fecha.
 
 ```
 https://mcp.cumplida.com/mcp
@@ -26,6 +49,19 @@ Es un servidor MCP remoto (Streamable HTTP) de Cumplida. Responde con:
 
 Este repositorio documenta el servicio y trae ejemplos. El código del servidor no se publica.
 
+## Uso en cinco líneas
+
+```bash
+claude mcp add --transport http cumplida-biblioteca https://mcp.cumplida.com/mcp
+```
+
+Después, en la conversación: «Léame el artículo 69-B del CFF vigente al 30 de junio de 2026 y deme su cita formal.»
+En Claude, ChatGPT, Cursor y cualquier otro cliente MCP, vea [Conectarlo](#conectarlo).
+
+## Consulta en línea
+
+La misma biblioteca, en el navegador y sin conector: [cumplida.com/biblioteca](https://cumplida.com/biblioteca).
+
 ## Contenido
 
 - [Qué contiene](#qué-contiene)
@@ -35,6 +71,7 @@ Este repositorio documenta el servicio y trae ejemplos. El código del servidor 
 - [Límites de uso](#límites-de-uso)
 - [Qué no es](#qué-no-es)
 - [Enlaces](#enlaces)
+- [Cómo citar](#cómo-citar)
 - [Summary in English](#summary-in-english)
 
 ## Qué contiene
@@ -352,8 +389,16 @@ Los declara el propio servidor en sus instrucciones:
 | Soporte y errores en un texto legal | https://cumplida.com/soporte · un *issue* en este repositorio |
 | Registro oficial de MCP | `com.cumplida/biblioteca` |
 
-Cómo citar la biblioteca: [`CITATION.cff`](CITATION.cff). Cambios del servicio: [`CHANGELOG.md`](CHANGELOG.md).
-Seguridad: [`SECURITY.md`](SECURITY.md).
+Cambios del servicio: [`CHANGELOG.md`](CHANGELOG.md). Cómo contribuir: [`CONTRIBUTING.md`](CONTRIBUTING.md).
+Soporte: [`SUPPORT.md`](SUPPORT.md). Seguridad: [`SECURITY.md`](SECURITY.md).
+
+## Cómo citar
+
+> Cumplida (2026). *Biblioteca fiscal de Cumplida · edición abierta* (versión 1.6.1). Servidor MCP,
+> https://mcp.cumplida.com/mcp. https://github.com/Cumplida/biblioteca-fiscal-mcp
+
+Cada disposición o precedente se cita además con su propia cita formal (`como_citar`) y la fecha de consulta. También en
+[`CITATION.cff`](CITATION.cff).
 
 ## Licencia
 
@@ -384,4 +429,23 @@ PRODECON with their validity and binding force, and it checks the citations in a
 - **Not advice:** consultation material only, not tax or legal advice. Every result carries its official source, its
   validity and the consultation date.
 
-Cumplida · Zapopan, Jalisco, México · [cumplida.com](https://cumplida.com)
+<!-- cumplida:pie -->
+---
+
+## Sobre Cumplida
+
+Cumplida es software de auditoría y cumplimiento fiscal para despachos contables de México. Con la e.firma de cada cliente descarga del SAT sus CFDI y declaraciones y los concilia todos los días para decirle al despacho qué falta, qué no cuadra y qué riesgo tiene.
+
+[cumplida.com](https://cumplida.com) · [Biblioteca fiscal](https://cumplida.com/biblioteca) · [Todas las herramientas abiertas](https://github.com/Cumplida) · [hola@cumplida.com](mailto:hola@cumplida.com)
+
+### Otras herramientas abiertas de Cumplida
+
+| Repositorio | Qué hace | Para quién |
+| --- | --- | --- |
+| [rfc-mx](https://github.com/Cumplida/rfc-mx) | Valida RFC y CURP con su dígito verificador y explica por qué no son válidos. JavaScript, Python y línea de comandos. | Contadores y fiscalistas · Quienes programan |
+| [dias-habiles-fiscales](https://github.com/Cumplida/dias-habiles-fiscales) | Cuenta plazos fiscales en días hábiles conforme al artículo 12 del CFF, con los días inhábiles del SAT. JavaScript y Python. | Contadores y fiscalistas · Quienes programan |
+| [recargos-y-actualizacion](https://github.com/Cumplida/recargos-y-actualizacion) | Calcula la actualización y los recargos de una contribución (CFF 17-A y 21) con el INPC y las tasas oficiales. JavaScript y Python. | Contadores y fiscalistas · Quienes programan |
+| [datos-fiscales-mx](https://github.com/Cumplida/datos-fiscales-mx) | Datos fiscales de fuente oficial en JSON y CSV: Plan Maestro 2026, INPC, tasas de recargos y tarifa del RESICO. | Contadores y fiscalistas · Quienes programan |
+
+<sub>© 2026 Cumplida · Zapopan, Jalisco, México · Licencia de este repositorio: [MIT](LICENSE) · No constituye asesoría fiscal ni legal.</sub>
+<!-- /cumplida:pie -->
